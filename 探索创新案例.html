@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>文化创新案例 | 中国传统文化与现代传承</title>
+<!-- 引入Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- 引入Font Awesome -->
+<link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<!-- 配置Tailwind自定义主题 -->
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#FF0000', // 中国红作为主色调
+secondary: '#E9B872', // 传统金色作为辅助色
+ink: '#2D2926', // 墨色作为文本主色
+paper: '#F8F4E3', // 宣纸色作为背景色
+bamboo: '#70877F', // 竹青色作为点缀色
+},
+fontFamily: {
+sans: ['Noto Sans SC', 'sans-serif'],
+serif: ['Noto Serif SC', 'serif'],
+},
+}
+}
+</script>
+<!-- 自定义工具类 -->
+<style type="text/tailwindcss">
+@layer utilities {
+.content-auto {
+content-visibility: auto;
+}
+.text-shadow {
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+.bg-texture {
+background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23bfa58e' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+.scroll-smooth {
+scroll-behavior: smooth;
+}
+.section-divider {
+position: relative;
+height: 30px;
+overflow: hidden;
+}
+.section-divider::after {
+content: "❦";
+position: absolute;
+left: 50%;
+transform: translateX(-50%);
+color: #ff0000;
+font-size: 1.5rem;
+}
+.section-divider::before {
+content: "";
+position: absolute;
+width: 45%;
+height: 1px;
+background-color: #9E2A2B;
+top: 50%;
+}
+.section-divider::before {
+left: 0;
+}
+.section-divider::after {
+background-color: #F8F4E3;
+padding: 0 1rem;
+}
+.case-card:hover .case-image {
+transform: scale(1.05);
+}
+.case-card:hover {
+transform: translateY(-5px);
+}
+}
+</style>
+<!-- 引入Google字体 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-paper bg-texture text-ink font-sans antialiased scroll-smooth">
+<!-- 导航栏 -->
+<header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-paper/90 backdrop-blur-sm shadow-sm">
+<div class="container mx-auto px-4 py-3 flex justify-between items-center">
+<a href="网站开发-传统文化.html" class="flex items-center space-x-2">
+<span class="text-primary text-2xl"><i class="fa fa-pagelines"></i></span>
+<span class="font-serif font-bold text-xl md:text-2xl">文传</span>
+</a>
+
+<!-- 桌面导航 -->
+<nav class="hidden md:flex items-center space-x-8">
+<a href="网站开发-传统文化.html#home" class="font-medium hover:text-primary transition-colors">首页</a>
+<a href="网站开发-传统文化.html#culture" class="font-medium hover:text-primary transition-colors">传统文化</a>
+<a href="网站开发-传统文化.html#inheritance" class="font-medium hover:text-primary transition-colors">现代传承</a>
+<a href="网站开发-传统文化.html#stories" class="font-medium hover:text-primary transition-colors">传承故事</a>
+<a href="网站开发-传统文化.html#gallery" class="font-medium hover:text-primary transition-colors">文化图鉴</a>
+<a href="网站开发-传统文化.html#contact" class="font-medium hover:text-primary transition-colors">联系我们</a>
+</nav>
+
+<!-- 移动端菜单按钮 -->
+<button id="menu-toggle" class="md:hidden text-ink text-xl">
+<i class="fa fa-bars"></i>
+</button>
+</div>
+
+<!-- 移动端导航菜单 -->
+<div id="mobile-menu" class="md:hidden hidden bg-paper border-t border-gray-200">
+<div class="container mx-auto px-4 py-3 flex flex-col space-y-4">
+<a href="网站开发-传统文化.html#home" class="py-2 font-medium hover:text-primary transition-colors">首页</a>
+<a href="网站开发-传统文化.html#culture" class="py-2 font-medium hover:text-primary transition-colors">传统文化</a>
+<a href="网站开发-传统文化.html#inheritance" class="py-2 font-medium hover:text-primary transition-colors">现代传承</a>
+<a href="网站开发-传统文化.html#stories" class="py-2 font-medium hover:text-primary transition-colors">传承故事</a>
+<a href="网站开发-传统文化.html#gallery" class="py-2 font-medium hover:text-primary transition-colors">文化图鉴</a>
+<a href="网站开发-传统文化.html#contact" class="py-2 font-medium hover:text-primary transition-colors">联系我们</a>
+</div>
+</div>
+</header>
+
+<!-- 页面标题区域 -->
+<section class="pt-28 pb-16 bg-ink">
+<div class="container mx-auto px-4">
+<div class="max-w-4xl mx-auto text-center">
+<h1 class="font-serif font-bold text-[clamp(2rem,5vw,3rem)] mb-6 text-primary">传统文化创新案例</h1>
+<p class="text-primary text-lg max-w-2xl mx-auto">探索当代设计师、艺术家和创作者如何将传统文化元素与现代设计理念相结合，创造出既有文化底蕴又符合现代审美的作品。</p>
+</div>
+</div>
+</section>
+
+<!-- 案例分类筛选 -->
+<section class="py-8 bg-white">
+<div class="container mx-auto px-4">
+<div class="flex flex-wrap justify-center gap-4">
+<button class="case-filter active bg-primary text-white px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="all">
+全部案例
+</button>
+<button class="case-filter bg-paper text-ink hover:bg-primary/10 px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="fashion">
+服饰时尚
+</button>
+<button class="case-filter bg-paper text-ink hover:bg-primary/10 px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="digital">
+数字媒体
+</button>
+<button class="case-filter bg-paper text-ink hover:bg-primary/10 px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="product">
+产品设计
+</button>
+<button class="case-filter bg-paper text-ink hover:bg-primary/10 px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="architecture">
+建筑空间
+</button>
+</div>
+</div>
+</section>
+
+<!-- 创新案例展示 -->
+<section class="py-16 bg-paper">
+<div class="container mx-auto px-4">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- 案例1 -->
+<div class="case-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300" data-category="fashion">
+<div class="h-60 overflow-hidden">
+<img src="https://ts1.tc.mm.bing.net/th/id/OIP-C.6OWn9FDps8t2jjr-xh3PAAAAAA?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="故宫文创系列" class="case-image w-full h-full object-cover transition-transform duration-700">
+</div>
+<div class="p-6">
+<div class="flex items-center mb-3">
+<span class="bg-primary/10 text-primary text-xs font-medium px-3 py-1 rounded-full">服饰时尚</span>
+</div>
+<h3 class="font-serif font-bold text-xl mb-2">故宫文创服饰系列</h3>
+<p class="text-gray-700 mb-4 line-clamp-3">
+将故宫博物院珍藏的传统纹样与现代服装设计相结合，推出了一系列兼具文化内涵与时尚感的服饰作品，让千年文物图案焕发新生。
+</p>
+<div class="flex justify-between items-center">
+<span class="text-sm text-gray-600"><i class="fa fa-calendar-o mr-1"></i> 2023年</span>
+<a href="故宫文创服饰系列.html" class="text-primary font-medium hover:underline">查看详情</a>
+</div>
+</div>
+</div>
+
+<!-- 案例2 -->
+<div class="case-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300" data-category="digital">
+<div class="h-60 overflow-hidden">
+<img src="https://img.d-arts.cn/grab_img/0fdcc243a69279c146722cef0ffb5e6d1628402678.jpeg" alt="敦煌飞天数字艺术展" class="case-image w-full h-full object-cover transition-transform duration-700">
+</div>
+<div class="p-6">
+<div class="flex items-center mb-3">
+<span class="bg-primary/10 text-primary text-xs font-medium px-3 py-1 rounded-full">数字媒体</span>
+</div>
+<h3 class="font-serif font-bold text-xl mb-2">敦煌飞天数字艺术展</h3>
+<p class="text-gray-700 mb-4 line-clamp-3">
+利用VR/AR技术重现敦煌莫高窟壁画艺术，观众可以通过沉浸式体验穿越时空，与千年壁画中的飞天仙女互动，感受传统艺术的现代演绎。
+</p>
+<div class="flex justify-between items-center">
+<span class="text-sm text-gray-600"><i class="fa fa-calendar-o mr-1"></i> 2022年</span>
+<a href="敦煌飞天数字艺术展.html" class="text-primary font-medium hover:underline">查看详情</a>
+</div>
+</div>
+</div>
+
+<!-- 案例3 -->
+<div class="case-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300" data-category="product">
+<div class="h-60 overflow-hidden">
+<img src="https://ts1.tc.mm.bing.net/th/id/R-C.3377735f4031f4a51fda1572ce798929?rik=%2fU7gYKsYub0ygA&riu=http%3a%2f%2fyun.lehome114.com%2fattached%2fcylzs%2fimage%2f20201207%2f20201207134754_62108.jpg&ehk=jvSAHIeayp6olHH3zaSsjsCqmo6NWwqQNq2ER5c2oys%3d&risl=&pid=ImgRaw&r=0" alt="青花瓷元素智能家居" class="case-image w-full h-full object-cover transition-transform duration-700">
+</div>
+<div class="p-6">
+<div class="flex items-center mb-3">
+<span class="bg-primary/10 text-primary text-xs font-medium px-3 py-1 rounded-full">产品设计</span>
+</div>
+<h3 class="font-serif font-bold text-xl mb-2">青花瓷元素智能家居</h3>
+<p class="text-gray-700 mb-4 line-clamp-3">
+将传统青花瓷纹样融入现代智能家居产品设计，打造出既有东方美学韵味又具备科技感的家居用品，让传统文化走进现代生活。
+</p>
+<div class="flex justify-between items-center">
+<span class="text-sm text-gray-600"><i class="fa fa-calendar-o mr-1"></i> 2023年</span>
+<a href="青花瓷元素智能家居.html" class="text-primary font-medium hover:underline">查看详情</a>
+</div>
+</div>
+</div>
+
+<!-- 案例4 -->
+<div class="case-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300" data-category="architecture">
+<div class="h-60 overflow-hidden">
+<img src="https://p8.itc.cn/images01/20211115/0e64632065ee41ae83eb3e5ac21cf17f.jpeg" alt="新中式园林酒店" class="case-image w-full h-full object-cover transition-transform duration-700">
+</div>
+<div class="p-6">
+<div class="flex items-center mb-3">
+<span class="bg-primary/10 text-primary text-xs font-medium px-3 py-1 rounded-full">建筑空间</span>
+</div>
+<h3 class="font-serif font-bold text-xl mb-2">新中式园林酒店</h3>
+<p class="text-gray-700 mb-4 line-clamp-3">
+借鉴苏州园林的造园理念与空间布局，结合现代酒店功能需求，打造出既有传统园林意境又满足现代生活品质的酒店空间。
+</p>
+<div class="flex justify-between items-center">
+<span class="text-sm text-gray-600"><i class="fa fa-calendar-o mr-1"></i> 2021年</span>
+<a href="新中式园林酒店.html" class="text-primary font-medium hover:underline">查看详情</a>
+</div>
+</div>
+</div>
+
+<!-- 案例5 -->
+<div class="case-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300" data-category="fashion">
+<div class="h-60 overflow-hidden">
+<img src="https://a0.leadongcdn.com/cloud/krBqoKkkSRmpimormjk/miaozucixiuyuansu.png" alt="苗族刺绣现代时装" class="case-image w-full h-full object-cover transition-transform duration-700">
+</div>
+<div class="p-6">
+<div class="flex items-center mb-3">
+<span class="bg-primary/10 text-primary text-xs font-medium px-3 py-1 rounded-full">服饰时尚</span>
+</div>
+<h3 class="font-serif font-bold text-xl mb-2">苗族刺绣现代时装</h3>
+<p class="text-gray-700 mb-4 line-clamp-3">
+邀请苗族绣娘合作，将传统苗族刺绣工艺与现代时装剪裁相结合，推出高端时装系列，既保护了非遗技艺又拓展了其现代应用。
+</p>
+<div class="flex justify-between items-center">
+<span class="text-sm text-gray-600"><i class="fa fa-calendar-o mr-1"></i> 2022年</span>
+<a href="苗族刺绣现代时装.html" class="text-primary font-medium hover:underline">查看详情</a>
+</div>
+</div>
+</div>
+
+<!-- 案例6 -->
+<div class="case-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300" data-category="digital">
+<div class="h-60 overflow-hidden">
+<img src="https://ts2.tc.mm.bing.net/th/id/OIP-C.I0l2wM6MXjNx-Vmu7At7iAHaJ4?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="古诗词AI创作平台" class="case-image w-full h-full object-cover transition-transform duration-700">
+</div>
+<div class="p-6">
+<div class="flex items-center mb-3">
+<span class="bg-primary/10 text-primary text-xs font-medium px-3 py-1 rounded-full">数字媒体</span>
+</div>
+<h3 class="font-serif font-bold text-xl mb-2">古诗词AI创作平台</h3>
+<p class="text-gray-700 mb-4 line-clamp-3">
+基于大数据和人工智能技术，开发的古诗词学习与创作平台，帮助现代人学习传统诗词，并能辅助创作符合格律的现代诗词作品。
+</p>
+<div class="flex justify-between items-center">
+<span class="text-sm text-gray-600"><i class="fa fa-calendar-o mr-1"></i> 2023年</span>
+<a href="古诗词AI创作平台.html" class="text-primary font-medium hover:underline">查看详情</a>
+</div>
+</div>
+</div>
+</div>
+
+
+<!-- 加载更多按钮 -->
+<div class="text-center mt-12">
+<button id="load-more" class="inline-block border-2 border-primary text-primary hover:bg-primary hover:text-white font-medium py-3 px-8 rounded-md transition-all">
+加载更多案例 <i class="fa fa-refresh ml-2"></i>
+</button>
+</div>
+</div>
+</section>
+
+<!-- 案例亮点分析 -->
+<section class="py-16 bg-white">
+<div class="container mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="font-serif font-bold text-[clamp(1.8rem,4vw,2.5rem)] text-ink mb-4">
+创新案例亮点分析
+</h2>
+<p class="text-gray-700 max-w-2xl mx-auto">
+这些优秀的文化创新案例展现了传统文化在当代的多元可能性，为文化传承提供了新的思路与方法。
+</p>
+<div class="section-divider mt-6"></div>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="text-center p-6">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+<i class="fa fa-lightbulb-o text-2xl text-primary"></i>
+</div>
+<h3 class="font-serif font-bold text-xl mb-3">元素重构</h3>
+<p class="text-gray-700">
+提取传统纹样、符号的核心特征，进行现代化重构，既保留文化基因又符合现代审美。
+</p>
+</div>
+
+<div class="text-center p-6">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+<i class="fa fa-cogs text-2xl text-primary"></i>
+</div>
+<h3 class="font-serif font-bold text-xl mb-3">技术融合</h3>
+<p class="text-gray-700">
+利用现代科技手段赋能传统文化，拓展传播渠道与体验方式，增强文化感染力。
+</p>
+</div>
+
+<div class="text-center p-6">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+<i class="fa fa-users text-2xl text-primary"></i>
+</div>
+<h3 class="font-serif font-bold text-xl mb-3">跨界合作</h3>
+<p class="text-gray-700">
+打破传统与现代、不同领域间的壁垒，通过跨界合作创造文化传承新模式。
+</p>
+</div>
+
+<div class="text-center p-6">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+<i class="fa fa-life-ring text-2xl text-primary"></i>
+</div>
+<h3 class="font-serif font-bold text-xl mb-3">生活融入</h3>
+<p class="text-gray-700">
+将传统文化元素融入现代生活用品与场景，让文化传承回归日常生活。
+</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 订阅部分 -->
+
+
+
+
+<!-- 返回顶部按钮 -->
+<button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all z-50">
+<i class="fa fa-arrow-up"></i>
+</button>
+
+<!-- JavaScript -->
+<script>
+// 移动端菜单切换
+const menuToggle = document.getElementById('menu-toggle');
+const mobileMenu = document.getElementById('mobile-menu');
+
+menuToggle.addEventListener('click', () => {
+mobileMenu.classList.toggle('hidden');
+const icon = menuToggle.querySelector('i');
+if (icon.classList.contains('fa-bars')) {
+icon.classList.replace('fa-bars', 'fa-times');
+} else {
+icon.classList.replace('fa-times', 'fa-bars');
+}
+});
+
+// 导航栏滚动效果
+const navbar = document.getElementById('navbar');
+const backToTop = document.getElementById('back-to-top');
+
+window.addEventListener('scroll', () => {
+if (window.scrollY > 100) {
+navbar.classList.add('py-2', 'shadow');
+navbar.classList.remove('py-3');
+
+backToTop.classList.remove('opacity-0', 'invisible');
+backToTop.classList.add('opacity-100', 'visible');
+} else {
+navbar.classList.add('py-3');
+navbar.classList.remove('py-2', 'shadow');
+
+backToTop.classList.add('opacity-0', 'invisible');
+backToTop.classList.remove('opacity-100', 'visible');
+}
+});
+
+// 返回顶部功能
+backToTop.addEventListener('click', () => {
+window.scrollTo({
+top: 0,
+behavior: 'smooth'
+});
+});
+
+// 案例过滤器功能
+const filterButtons = document.querySelectorAll('.case-filter');
+const caseItems = document.querySelectorAll('.case-card');
+
+filterButtons.forEach(button => {
+button.addEventListener('click', () => {
+// 移除所有按钮的活跃状态
+filterButtons.forEach(btn => {
+btn.classList.remove('active', 'bg-primary', 'text-white');
+btn.classList.add('bg-paper', 'text-ink', 'hover:bg-primary/10');
+});
+
+// 添加当前按钮的活跃状态
+button.classList.add('active', 'bg-primary', 'text-white');
+button.classList.remove('bg-paper', 'text-ink', 'hover:bg-primary/10');
+
+const filter = button.getAttribute('data-filter');
+
+caseItems.forEach(item => {
+if (filter === 'all' || item.getAttribute('data-category') === filter) {
+item.style.display = 'block';
+// 添加淡入动画
+setTimeout(() => {
+item.style.opacity = '1';
+item.style.transform = 'translateY(0)';
+}, 50);
+} else {
+// 添加淡出动画
+item.style.opacity = '0';
+item.style.transform = 'translateY(20px)';
+setTimeout(() => {
+item.style.display = 'none';
+}, 300);
+}
+});
+});
+});
+
+// 加载更多按钮功能
+const loadMoreBtn = document.getElementById('load-more');
+loadMoreBtn.addEventListener('click', () => {
+// 模拟加载中状态
+loadMoreBtn.innerHTML = '加载中... <i class="fa fa-spinner fa-spin ml-2"></i>';
+loadMoreBtn.disabled = true;
+
+// 模拟加载延迟
+setTimeout(() => {
+loadMoreBtn.innerHTML = '没有更多案例了 <i class="fa fa-check ml-2"></i>';
+loadMoreBtn.classList.remove('border-2', 'border-primary', 'text-primary', 'hover:bg-primary', 'hover:text-white');
+loadMoreBtn.classList.add('bg-gray-200', 'text-gray-500', 'cursor-not-allowed');
+}, 1500);
+});
+
+// 平滑滚动
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function (e) {
+e.preventDefault();
+
+// 关闭移动端菜单（如果打开）
+if (!mobileMenu.classList.contains('hidden')) {
+mobileMenu.classList.add('hidden');
+const icon = menuToggle.querySelector('i');
+icon.classList.replace('fa-times', 'fa-bars');
+}
+
+const targetId = this.getAttribute('href');
+if (targetId === '#') return;
+
+const targetElement = document.querySelector(targetId);
+if (targetElement) {
+targetElement.scrollIntoView({
+behavior: 'smooth'
+});
+}
+});
+});
+</script>
+</body>
+</html>

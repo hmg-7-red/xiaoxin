@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>苗族刺绣现代时装 | 非遗技艺与当代时尚的碰撞</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- 配置Tailwind自定义主题 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#9E2A2B', // 中国红作为主色调
+                        secondary: '#E9B872', // 传统金色作为辅助色
+                        ink: '#2D2926', // 墨色作为文本主色
+                        paper: '#F8F4E3', // 宣纸色作为背景色
+                        bamboo: '#70877F', // 竹青色作为点缀色
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- 自定义工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            }
+            .bg-texture {
+                background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23bfa58e' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            }
+            .scroll-smooth {
+                scroll-behavior: smooth;
+            }
+        }
+    </style>
+    <!-- 引入Google字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-paper bg-texture text-ink font-sans antialiased scroll-smooth">
+    <!-- 导航栏 -->
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-paper/90 backdrop-blur-sm shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-primary text-2xl"><i class="fa fa-pagelines"></i></span>
+                <span class="font-serif font-bold text-xl md:text-2xl">文传</span>
+            </div>
+
+            <!-- 桌面导航 -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <span class="font-medium text-primary cursor-default">首页</span>
+                <span class="font-medium text-primary cursor-default">传统文化</span>
+                <span class="font-medium text-primary cursor-default">现代传承</span>
+                <span class="font-medium text-primary cursor-default">传承故事</span>
+                <span class="font-medium text-primary cursor-default">文化图鉴</span>
+                <span class="font-medium text-primary cursor-default">联系我们</span>
+            </nav>
+
+            <!-- 移动端菜单按钮 -->
+            <button id="menu-toggle" class="md:hidden text-ink text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- 移动端导航菜单 -->
+        <div id="mobile-menu" class="md:hidden hidden bg-paper border-t border-gray-200">
+            <div class="container mx-auto px-4 py-3 flex flex-col space-y-4">
+                <span class="py-2 font-medium text-primary cursor-default">首页</span>
+                <span class="py-2 font-medium text-primary cursor-default">传统文化</span>
+                <span class="py-2 font-medium text-primary cursor-default">现代传承</span>
+                <span class="py-2 font-medium text-primary cursor-default">传承故事</span>
+                <span class="py-2 font-medium text-primary cursor-default">文化图鉴</span>
+                <span class="py-2 font-medium text-primary cursor-default">联系我们</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面标题区域 -->
+    <section class="pt-28 pb-16 bg-ink text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="font-serif font-bold text-[clamp(2rem,5vw,3rem)] mb-6">苗族刺绣现代时装</h1>
+                <p class="text-white/80 text-lg">将千年苗族刺绣技艺与现代服装设计相结合，让非遗文化在时尚舞台绽放新彩。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目详情 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <div class="space-y-8">
+                    <div>
+                        <span class="bg-primary/10 text-primary text-xs font-medium px-3 py-1 rounded-full">非遗创新</span>
+                        <p class="text-sm text-gray-500 mt-2"><i class="fa fa-calendar-o mr-1"></i> 项目始于2019年，2021年发布首个系列</p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">缘起：一次黔东南的采风之旅</h2>
+                        <p class="text-gray-700 mb-4">
+                            2018年深秋，时装设计师陈曦在黔东南苗族侗族自治州采风时，偶然见到了苗族妇女制作的百鸟衣。那件缀满彩色刺绣、耗时三年完成的传统服饰，让她震撼不已。更让她揪心的是，当地老人说，随着年轻人外出务工，这项需要十年才能掌握的技艺正面临失传。
+                        </p>
+                        <p class="text-gray-700">
+                            回到工作室后，陈曦辗转难眠。她意识到，传统刺绣不应只停留在博物馆或节日盛装中，而应找到与现代生活的连接点。经过半年筹备，她组建了一支包含民族学学者、非遗传承人和时尚设计师的团队，正式启动"锦绣苗韵"项目，旨在将苗族刺绣技艺融入现代时装设计。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">创作过程：传统技艺的时尚转译</h2>
+                        <p class="text-gray-700 mb-4">
+                            2019年春，团队再次深入黔东南，走访了32个苗寨，记录了87种传统刺绣纹样和技法。苗族刺绣讲究"见物起兴"，每种纹样都有其文化寓意——蝴蝶纹象征生命起源，鱼纹代表丰收，鸟纹寓意吉祥。传承人潘玉珍老人手把手教设计师们辨认这些纹样背后的故事。
+                        </p>
+                        <p class="text-gray-700 mb-4">
+                            设计过程中，团队面临着如何平衡传统与现代的难题。直接使用繁复的传统刺绣会显得过于厚重，失去时装的轻盈感。经过200多次试验，他们最终找到了解决方案：保留核心纹样的神韵，但简化细节；将大面积刺绣改为局部点缀；开发更细的绣线以适应现代面料。
+                        </p>
+                        <p class="text-gray-700">
+                            2020年冬季，首批样品完成。当看到苗族绣娘用传统技法绣出的抽象蝴蝶纹出现在简约连衣裙的肩部时，参与项目的年轻绣娘杨春燕激动地说："这是我第一次看到奶奶教我的手艺能出现在这样的衣服上，我也想穿一件！"
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">发布与反响：非遗时尚的破圈之路</h2>
+                        <p class="text-gray-700 mb-4">
+                            2021年3月，"锦绣苗韵"系列在上海时装周亮相。当模特穿着融合苗族刺绣元素的风衣、卫衣、礼服走过T台时，现场掌声雷动。其中一件黑色西装外套，在肘部位置绣有简化的苗族龙纹，既保持了西装的干练，又增添了文化韵味，成为全场焦点。
+                        </p>
+                        <p class="text-gray-700 mb-4">
+                            系列发布后，迅速获得市场关注。北京某时尚买手店店主李敏说："我们原本担心传统元素会曲高和寡，没想到年轻顾客特别喜欢，尤其是那些了解纹样寓意后再来购买的消费者，他们觉得穿这样的衣服很有文化自信。"
+                        </p>
+                        <p class="text-gray-700">
+                            更重要的是，这个项目为当地绣娘带来了稳定收入。项目启动前，潘玉珍老人的刺绣作品一年最多能卖出3件；项目合作后，她带领的绣娘合作社每月能接到稳定订单，年轻绣娘的月收入可达4000元，已有12名外出务工的年轻人返乡加入。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">文化传承：让古老技艺焕发新生</h2>
+                        <p class="text-gray-700 mb-4">
+                            2022年，团队在贵阳开设了"苗绣工坊"，邀请传承人定期授课，已有超过500名都市年轻人报名学习基础苗绣。学员张曼说："学习后才知道，看似简单的一针一线都有讲究，苗族妇女没有文字，她们是用刺绣记录历史和情感。"
+                        </p>
+                        <p class="text-gray-700">
+                            目前，项目已扩展到银饰、蜡染等其他苗族工艺的现代转化，形成了一条连接传统与现代的文化产业链。这种"设计师+传承人+市场"的模式，不仅让古老技艺获得了新生，更让苗族文化通过时尚这一载体，走向了更广阔的舞台。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-ink text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center text-white/50 text-sm">
+                <p>© 2023 中国传统文化与现代传承. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all z-50">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuToggle.querySelector('i');
+            if (icon.classList.contains('fa-bars')) {
+                icon.classList.replace('fa-bars', 'fa-times');
+            } else {
+                icon.classList.replace('fa-times', 'fa-bars');
+            }
+        });
+
+        // 导航栏滚动效果
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('py-2', 'shadow');
+                navbar.classList.remove('py-3');
+
+                backToTop.classList.remove('opacity-0', 'invisible');
+                backToTop.classList.add('opacity-100', 'visible');
+            } else {
+                navbar.classList.add('py-3');
+                navbar.classList.remove('py-2', 'shadow');
+
+                backToTop.classList.add('opacity-0', 'invisible');
+                backToTop.classList.remove('opacity-100', 'visible');
+            }
+        });
+
+        // 返回顶部功能
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
+    

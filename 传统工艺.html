@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>传统工艺 - 中国传统文化</title>
+    <!-- 引入外部资源 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- 配置Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#9E2A2B', // 中国红
+                        secondary: '#D4AF37', // 传统金
+                        ink: '#2D2926', // 墨色
+                        paper: '#F8F4E3', // 宣纸色
+                        craft: '#8D6E63', // 工艺棕
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- 自定义工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            }
+            .bg-texture {
+                background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23bfa58e' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            }
+            .craft-card {
+                transition: all 0.3s ease;
+            }
+            .craft-card:hover {
+                transform: translateY(-5px) scale(1.02);
+            }
+        }
+    </style>
+    
+    <!-- 引入字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-paper bg-texture text-ink font-sans">
+    <!-- 导航栏 -->
+    <header class="bg-paper/90 backdrop-blur-sm shadow-sm py-3">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="网站开发-传统文化.html" class="flex items-center space-x-2">
+                <span class="text-primary text-2xl"><i class="fa fa-pagelines"></i></span>
+                <span class="font-serif font-bold text-xl">文传</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-6">
+                <a href="网站开发-传统文化.html#home" class="hover:text-primary transition-colors">首页</a>
+                <a href="网站开发-传统文化.html#culture" class="hover:text-primary transition-colors">传统文化</a>
+                <a href="#" class="text-primary font-medium">传统工艺</a>
+                <a href="网站开发-传统文化.html#stories" class="hover:text-primary transition-colors">传承故事</a>
+                <a href="网站开发-传统文化.html#gallery" class="hover:text-primary transition-colors">文化图鉴</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="pt-8 pb-16">
+        <!-- 标题区域 -->
+        <section class="relative h-64 md:h-80 flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="C:\Users\17352\Downloads\传统文化的传承故事.png" alt="传统工艺背景" class="w-full h-full object-cover opacity-60">
+                <div class="absolute inset-0 bg-primary/20"></div>
+            </div>
+            <div class="container mx-auto px-4 z-10 text-center">
+                <h1 class="font-serif font-bold text-[clamp(2rem,5vw,3rem)] text-white text-shadow mb-4">
+                    中国传统工艺
+                </h1>
+                <p class="text-white/90 max-w-2xl mx-auto">
+                    指尖上的千年智慧，一器一物皆匠心
+                </p>
+            </div>
+        </section>
+
+        <!-- 内容介绍 -->
+        <section class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- 左侧内容 -->
+                <div class="lg:col-span-2">
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        工艺的文化内涵
+                    </h2>
+                    
+                    <div class="prose max-w-none mb-8">
+                        <p class="mb-4 leading-relaxed">
+                            中国传统工艺是中华文明在造物领域的璀璨结晶，起源可追溯至新石器时代。从陶瓷玉器到织染刺绣，从建筑营造到文房器物，每一项工艺都凝聚着"天人合一"的造物哲学与"精益求精"的工匠精神。
+                        </p>
+                        
+                        <p class="mb-6 leading-relaxed">
+                            传统工艺以天然材料为基，以手工制作为核心，强调"材美、工巧、器雅"的和谐统一。匠人通过世代相传的技艺，将普通材料转化为承载文化记忆的艺术品，体现了中国人对生活美学的极致追求。
+                        </p>
+                        
+                        <div class="my-8">
+                            <img src="C:\Users\17352\Downloads\传统文化的传承故事 (8).png" alt="传统工艺制作" class="w-full h-auto rounded-lg shadow-md">
+                            <p class="text-sm text-gray-500 mt-2 text-center">传统工艺注重材质与工艺的完美结合</p>
+                        </div>
+                    </div>
+                    
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        主要传统工艺
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="craft-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-cup"></i></span>
+                                <h3 class="font-serif font-bold text-xl">陶瓷工艺</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                中国被誉为"瓷器之国"，景德镇青花瓷、宋代五大名窑等代表了陶瓷工艺的巅峰，体现"火与土"的艺术。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="craft-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-th"></i></span>
+                                <h3 class="font-serif font-bold text-xl">纺织刺绣</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                苏绣、湘绣、云锦、宋锦等技艺，以丝线为笔，在织物上呈现山水花鸟，彰显东方美学神韵。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="craft-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-tree"></i></span>
+                                <h3 class="font-serif font-bold text-xl">木雕工艺</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                东阳木雕、黄杨木雕等流派，在木头上雕刻出人物山水，广泛用于建筑、家具与陈设装饰。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="craft-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-paint-brush"></i></span>
+                                <h3 class="font-serif font-bold text-xl">漆器工艺</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                以天然生漆为原料，经数十道工序制成，色泽光亮、防腐耐用，雕漆、犀皮漆等技法独步天下。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 右侧边栏 -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white p-6 rounded-lg shadow-sm sticky top-24">
+                        <h3 class="font-serif font-bold text-xl mb-4 pb-2 border-b border-gray-200">工艺小知识</h3>
+                        
+                        <div class="space-y-4 mb-6">
+                            <div>
+                                <h4 class="font-medium text-primary mb-2">陶瓷"开片"</h4>
+                                <p class="text-gray-600 text-sm">
+                                    瓷器表面的自然裂纹，本为烧制缺陷，后被宋人发现其美学价值，成为哥窑等名瓷的典型特征。
+                                </p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-medium text-primary mb-2">刺绣"劈丝"</h4>
+                                <p class="text-gray-600 text-sm">
+                                    苏绣等工艺中，将一根丝线劈成数十根细如发丝的线，用于表现物象的细腻质感。
+                                </p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-medium text-primary mb-2">漆器"髹涂"</h4>
+                                <p class="text-gray-600 text-sm">
+                                    漆器制作中的涂漆工艺，需反复髹涂数十层甚至上百层，每层干透后打磨，最终形成光滑表面。
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <a href="网站开发-传统文化.html#gallery" class="block w-full bg-primary hover:bg-primary/90 text-white text-center font-medium py-3 rounded-md transition-colors">
+                            查看工艺图鉴
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 现代传承 -->
+        <section class="bg-primary/5 py-12">
+            <div class="container mx-auto px-4">
+                <h2 class="font-serif font-bold text-2xl md:text-3xl mb-8 text-center">传统工艺的现代传承</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-(repeat(auto-fit,minmax(300px,1fr))) gap-6">
+                    <div class="bg-white p-6 rounded-lg shadow-sm text-center">
+                        <div class="text-primary text-3xl mb-4"><i class="fa fa-certificate"></i></div>
+                        <h3 class="font-bold text-xl mb-3">非遗保护</h3>
+                        <p class="text-gray-600 text-sm">
+                            传统工艺被列入各级非物质文化遗产名录，政府设立专项基金支持传承人开展传习活动。
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <div class="text-primary text-3xl mb-4"><i class="fa fa-lightbulb-o">

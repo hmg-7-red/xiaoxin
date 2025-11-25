@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>传统艺术 - 中国传统文化</title>
+    <!-- 引入外部资源 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- 配置Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#9E2A2B', // 中国红
+                        secondary: '#E9B872', // 传统金色
+                        ink: '#2D2926', // 墨色
+                        paper: '#F8F4E3', // 宣纸色
+                        bamboo: '#70877F', // 竹青色
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- 自定义工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            }
+            .bg-texture {
+                background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23bfa58e' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            }
+        }
+    </style>
+    
+    <!-- 引入字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-paper bg-texture text-ink font-sans">
+    <!-- 导航栏 -->
+    <header class="bg-paper/90 backdrop-blur-sm shadow-sm py-3">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="网站开发-传统文化.html" class="flex items-center space-x-2">
+                <span class="text-primary text-2xl"><i class="fa fa-pagelines"></i></span>
+                <span class="font-serif font-bold text-xl">文传</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-6">
+                <a href="网站开发-传统文化.html#home" class="hover:text-primary transition-colors">首页</a>
+                <a href="网站开发-传统文化.html#culture" class="text-primary font-medium">传统文化</a>
+                <a href="网站开发-传统文化.html#inheritance" class="hover:text-primary transition-colors">现代传承</a>
+                <a href="网站开发-传统文化.html#stories" class="hover:text-primary transition-colors">传承故事</a>
+                <a href="网站开发-传统文化.html#gallery" class="hover:text-primary transition-colors">文化图鉴</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="pt-8 pb-16">
+        <!-- 标题区域 -->
+        <section class="relative h-64 md:h-80 flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="C:\Users\17352\Downloads\传统文化的传承故事 (7).png" alt="传统艺术背景" class="w-full h-full object-cover opacity-50">
+                <div class="absolute inset-0 bg-ink/50"></div>
+            </div>
+            <div class="container mx-auto px-4 z-10 text-center">
+                <h1 class="font-serif font-bold text-[clamp(2rem,5vw,3rem)] text-white text-shadow mb-4">
+                    中国传统艺术
+                </h1>
+                <p class="text-white/90 max-w-2xl mx-auto">
+                    笔墨丹青间，传承千年智慧；丝竹管弦中，奏响文化乐章
+                </p>
+            </div>
+        </section>
+
+        <!-- 内容介绍 -->
+        <section class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- 左侧内容 -->
+                <div class="lg:col-span-2">
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        传统艺术的精神内涵
+                    </h2>
+                    
+                    <div class="prose max-w-none mb-8">
+                        <p class="mb-4 leading-relaxed">
+                            中国传统艺术是中华文明的重要组成部分，它不仅是美的呈现，更是中国人哲学思想、生活态度和审美情趣的集中体现。从笔墨丹青到丝竹管弦，从戏曲表演到民间工艺，每一种艺术形式都承载着民族的记忆和智慧。
+                        </p>
+                        
+                        <p class="mb-6 leading-relaxed">
+                            传统艺术注重"意境"的营造，追求"神似"而非"形似"，强调人与自然的和谐统一。这种艺术精神深刻影响了中国人的审美观念，也为现代艺术创作提供了丰富的灵感源泉。
+                        </p>
+                        
+                        <div class="my-8">
+                            <img src="C:\Users\17352\Downloads\传统文化的传承故事 (5).png" alt="传统绘画艺术" class="w-full h-auto rounded-lg shadow-md">
+                            <p class="text-sm text-gray-500 mt-2 text-center">传统山水画注重意境营造，追求天人合一的境界</p>
+                        </div>
+                    </div>
+                    
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        主要艺术形式
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-xl mr-3"><i class="fa fa-paint-brush"></i></span>
+                                <h3 class="font-serif font-bold text-xl">书画艺术</h3>
+                            </div>
+                            <p class="text-gray-600">
+                                包括书法、国画等，以笔墨为工具，追求线条的韵律和意境的表达，是中国特有的艺术形式。
+                            </p>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-xl mr-3"><i class="fa fa-music"></i></span>
+                                <h3 class="font-serif font-bold text-xl">传统音乐</h3>
+                            </div>
+                            <p class="text-gray-600">
+                                以古琴、古筝、二胡等为代表的传统乐器，演奏出独具韵味的民族音乐，表达丰富情感。
+                            </p>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-xl mr-3"><i class="fa fa-theater-masks"></i></span>
+                                <h3 class="font-serif font-bold text-xl">戏曲表演</h3>
+                            </div>
+                            <p class="text-gray-600">
+                                京剧、昆曲等戏曲形式，集唱、念、做、打于一体，是综合性的传统舞台艺术。
+                            </p>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-xl mr-3"><i class="fa fa-scissors"></i></span>
+                                <h3 class="font-serif font-bold text-xl">民间艺术</h3>
+                            </div>
+                            <p class="text-gray-600">
+                                剪纸、皮影、泥塑等民间艺术，体现了劳动人民的创造力和生活智慧。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 右侧边栏 -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white p-6 rounded-lg shadow-sm sticky top-24">
+                        <h3 class="font-serif font-bold text-xl mb-4 pb-2 border-b border-gray-200">艺术小知识</h3>
+                        
+                        <div class="space-y-4 mb-6">
+                            <div>
+                                <h4 class="font-medium text-primary mb-2">国画四君子</h4>
+                                <p class="text-gray-600 text-sm">
+                                    指梅、兰、竹、菊四种植物，是国画中常见的题材，象征君子的高尚品格。
+                                </p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-medium text-primary mb-2">书法五体</h4>
+                                <p class="text-gray-600 text-sm">
+                                    篆、隶、楷、行、草五种书法字体，各具特色，体现了汉字的多样美感。
+                                </p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-medium text-primary mb-2">戏曲角色</h4>
+                                <p class="text-gray-600 text-sm">
+                                    分为生、旦、净、丑四大行当，每个行当又有细致的分工和表演特点。
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <a href="网站开发-传统文化.html#gallery" class="block w-full bg-primary hover:bg-primary/90 text-white text-center font-medium py-3 rounded-md transition-colors">
+                            查看艺术图鉴
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 现代传承 -->
+        <section class="bg-ink text-white py-12">
+            <div class="container mx-auto px-4">
+                <h2 class="font-serif font-bold text-2xl md:text-3xl mb-8 text-center">传统艺术的现代传承</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-ink/50 p-6 rounded-lg border border-white/10">
+                        <div class="text-secondary text-3xl mb-4"><i class="fa fa-graduation-cap"></i></div>
+                        <h3 class="font-bold text-xl mb-3">艺术教育普及</h3>
+                        <p class="text-white/80 text-sm">
+                            越来越多的学校和社区开设传统艺术课程，让青少年从小接触和学习传统艺术，培养文化自信。
+                        </p>
+                    </div>
+                    
+                    <div class="bg-ink/50 p-6 rounded-lg border border-white/10">
+                        <div class="text-secondary text-3xl mb-4"><i class="fa fa-lightbulb-o"></i></div>
+                        <h3 class="font-bold text-xl mb-3">创新表现形式</h3>
+                        <p class="text-white/80 text-sm">
+                            艺术家们将传统艺术元素与现代艺术形式结合，创作出既传统又时尚的艺术作品，吸引年轻观众。
+                        </p>
+                    </div>
+                    
+                    <div class="bg-ink/50 p-6 rounded-lg border border-white/10">
+                        <div class="text-secondary text-3xl mb-4"><i class="fa fa-globe"></i></div>
+                        <h3 class="font-bold text-xl mb-3">国际文化交流</h3>
+                        <p class="text-white/80 text-sm">
+                            通过国际展览、文化节等活动，中国传统艺术走向世界，成为文化交流的重要桥梁。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-ink text-white py-8 border-t border-white/10">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <p class="mb-4">返回主页面：<a href="网站开发-传统文化.html" class="text-secondary hover:underline">中国传统文化与现代传承</a></p>
+                <p class="text-white/50 text-sm">© 2023 文传 - 传承文化之根，绽放时代之光</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all z-50">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // 返回顶部功能
+        const backToTop = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTop.classList.remove('opacity-0', 'invisible');
+                backToTop.classList.add('opacity-100', 'visible');
+            } else {
+                backToTop.classList.add('opacity-0', 'invisible');
+                backToTop.classList.remove('opacity-100', 'visible');
+            }
+        });
+        
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>

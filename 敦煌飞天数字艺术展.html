@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>敦煌飞天数字艺术展 | 科技重现千年壁画之美</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- 配置Tailwind自定义主题 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#9E2A2B', // 中国红作为主色调
+                        secondary: '#E9B872', // 传统金色作为辅助色
+                        ink: '#2D2926', // 墨色作为文本主色
+                        paper: '#F8F4E3', // 宣纸色作为背景色
+                        bamboo: '#70877F', // 竹青色作为点缀色
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- 自定义工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            }
+            .bg-texture {
+                background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23bfa58e' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            }
+            .scroll-smooth {
+                scroll-behavior: smooth;
+            }
+        }
+    </style>
+    <!-- 引入Google字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-paper bg-texture text-ink font-sans antialiased scroll-smooth">
+    <!-- 导航栏 -->
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-paper/90 backdrop-blur-sm shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-primary text-2xl"><i class="fa fa-pagelines"></i></span>
+                <span class="font-serif font-bold text-xl md:text-2xl">文传</span>
+            </div>
+
+            <!-- 桌面导航 -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <span class="font-medium text-primary cursor-default">首页</span>
+                <span class="font-medium text-primary cursor-default">传统文化</span>
+                <span class="font-medium text-primary cursor-default">现代传承</span>
+                <span class="font-medium text-primary cursor-default">传承故事</span>
+                <span class="font-medium text-primary cursor-default">文化图鉴</span>
+                <span class="font-medium text-primary cursor-default">联系我们</span>
+            </nav>
+
+            <!-- 移动端菜单按钮 -->
+            <button id="menu-toggle" class="md:hidden text-ink text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- 移动端导航菜单 -->
+        <div id="mobile-menu" class="md:hidden hidden bg-paper border-t border-gray-200">
+            <div class="container mx-auto px-4 py-3 flex flex-col space-y-4">
+                <span class="py-2 font-medium text-primary cursor-default">首页</span>
+                <span class="py-2 font-medium text-primary cursor-default">传统文化</span>
+                <span class="py-2 font-medium text-primary cursor-default">现代传承</span>
+                <span class="py-2 font-medium text-primary cursor-default">传承故事</span>
+                <span class="py-2 font-medium text-primary cursor-default">文化图鉴</span>
+                <span class="py-2 font-medium text-primary cursor-default">联系我们</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面标题区域 -->
+    <section class="pt-28 pb-16 bg-ink text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="font-serif font-bold text-[clamp(2rem,5vw,3rem)] mb-6">敦煌飞天数字艺术展</h1>
+                <p class="text-white/80 text-lg">用现代数字技术重现莫高窟壁画艺术，让千年飞天走出洞窟，与当代观众对话。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 展览详情 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <div class="space-y-8">
+                    <div>
+                        <span class="bg-primary/10 text-primary text-xs font-medium px-3 py-1 rounded-full">数字艺术</span>
+                        <p class="text-sm text-gray-500 mt-2"><i class="fa fa-calendar-o mr-1"></i> 首展于2022年9月开幕，已巡回四城市</p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">缘起：一场跨越千年的对话</h2>
+                        <p class="text-gray-700 mb-4">
+                            2019年，敦煌研究院数字中心主任张伟在一次讲座中遇到了新媒体艺术家林楠。林楠提出的"让壁画动起来"的想法，与研究院正在探索的文物数字化展示不谋而合。当时，莫高窟为保护文物，每日限流3000人，大量游客无法亲见真容。
+                        </p>
+                        <p class="text-gray-700">
+                            经过三个月的可行性研究，"飞天重光"数字艺术展项目正式立项。团队决定以莫高窟第320窟、158窟等6个洞窟的飞天壁画为核心，运用VR、AR、全息投影等技术，打造一场沉浸式艺术体验。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">创作过程：科技与艺术的碰撞</h2>
+                        <p class="text-gray-700 mb-4">
+                            2020年春季，12人的核心团队进驻敦煌。他们首先用高清扫描技术对选定壁画进行数字化采集，单是第320窟的"散花飞天"就拍摄了1200多张照片，最终合成精度达0.1毫米的数字模型。
+                        </p>
+                        <p class="text-gray-700 mb-4">
+                            最具挑战的是让静态壁画"复活"。动画师李婷回忆："我们研究了大量敦煌舞谱和相关文献，参考了敦煌研究院舞蹈专家的意见，才确定了飞天飘带的运动轨迹。仅仅15秒的飞天起舞动画，我们就修改了47版。"
+                        </p>
+                        <p class="text-gray-700">
+                            2021年底，项目进入测试阶段。当第一位体验者戴上VR设备，"走进"数字复原的洞窟，看到飞天从壁画中飞出，环绕身边撒下花瓣时，激动得热泪盈眶——这个场景让团队确信，两年的努力没有白费。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">展览现场：观众与千年艺术的共鸣</h2>
+                        <p class="text-gray-700 mb-4">
+                            2022年9月，展览在敦煌国际会展中心开幕。开展首日就吸引了3000名观众，其中"洞窟漫游"展区最受欢迎——观众戴上VR设备，可360度观看数字复原的洞窟全景，还能与虚拟飞天进行简单互动。
+                        </p>
+                        <p class="text-gray-700 mb-4">
+                            北京中学生王萌在参观日记中写道："在全息剧场里，我仿佛真的坐在莫高窟中，看着飞天从头顶飞过，耳边是复原的唐代乐声。这种体验比课本上的图片生动一百倍，让我真正理解了什么是'飞天'。"
+                        </p>
+                        <p class="text-gray-700">
+                            截至2023年底，展览已在敦煌、北京、上海、成都四地展出，累计接待观众超过80万人次，其中30岁以下年轻人占比达62%，远超传统文物展的年轻观众比例。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">深远影响：数字技术赋能文化传承</h2>
+                        <p class="text-gray-700 mb-4">
+                            展览的成功促使敦煌研究院成立了专门的数字艺术部。2023年，他们与全国100所中小学合作开展"数字敦煌进校园"活动，通过简化版VR设备，让学生们在课堂上就能"参观"莫高窟。
+                        </p>
+                        <p class="text-gray-700">
+                            更意外的收获是，许多观众在参观数字展后，产生了实地探访莫高窟的愿望。据统计，2023年莫高窟的预约参观量同比增长35%，其中明确表示受数字展影响的占41%。这种"数字引流实体"的效应，为文化遗产保护与展示提供了新思路。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-ink text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center text-white/50 text-sm">
+                <p>© 2023 中国传统文化与现代传承. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all z-50">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuToggle.querySelector('i');
+            if (icon.classList.contains('fa-bars')) {
+                icon.classList.replace('fa-bars', 'fa-times');
+            } else {
+                icon.classList.replace('fa-times', 'fa-bars');
+            }
+        });
+
+        // 导航栏滚动效果
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('py-2', 'shadow');
+                navbar.classList.remove('py-3');
+
+                backToTop.classList.remove('opacity-0', 'invisible');
+                backToTop.classList.add('opacity-100', 'visible');
+            } else {
+                navbar.classList.add('py-3');
+                navbar.classList.remove('py-2', 'shadow');
+
+                backToTop.classList.add('opacity-0', 'invisible');
+                backToTop.classList.remove('opacity-100', 'visible');
+            }
+        });
+
+        // 返回顶部功能
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
+    

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>传统节日 - 中国传统文化</title>
+    <!-- 引入外部资源 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- 配置Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#E53122', // 节庆红
+                        secondary: '#F9A826', // 传统金
+                        ink: '#2D2926', // 墨色
+                        paper: '#F8F4E3', // 宣纸色
+                        festival: '#8D6E63', // 节日棕
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- 自定义工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            }
+            .bg-texture {
+                background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23bfa58e' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            }
+            .festival-card {
+                transition: all 0.3s ease;
+            }
+            .festival-card:hover {
+                transform: translateY(-5px) scale(1.02);
+            }
+        }
+    </style>
+    
+    <!-- 引入字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-paper bg-texture text-ink font-sans">
+    <!-- 导航栏 -->
+    <header class="bg-paper/90 backdrop-blur-sm shadow-sm py-3">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="网站开发-传统文化.html" class="flex items-center space-x-2">
+                <span class="text-primary text-2xl"><i class="fa fa-pagelines"></i></span>
+                <span class="font-serif font-bold text-xl">文传</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-6">
+                <a href="网站开发-传统文化.html#home" class="hover:text-primary transition-colors">首页</a>
+                <a href="网站开发-传统文化.html#culture" class="hover:text-primary transition-colors">传统文化</a>
+                <a href="#" class="text-primary font-medium">传统节日</a>
+                <a href="网站开发-传统文化.html#stories" class="hover:text-primary transition-colors">传承故事</a>
+                <a href="网站开发-传统文化.html#gallery" class="hover:text-primary transition-colors">文化图鉴</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="pt-8 pb-16">
+        <!-- 标题区域 -->
+        <section class="relative h-64 md:h-80 flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="https://img.ixintu.com/download/jpg/202001/172189271a4582a53061a6ce318cb24e.jpg!con" alt="传统节日背景" class="w-full h-full object-cover opacity-60">
+                <div class="absolute inset-0 bg-primary/20"></div>
+            </div>
+            <div class="container mx-auto px-4 z-10 text-center">
+                <h1 class="font-serif font-bold text-[clamp(2rem,5vw,3rem)] text-white text-shadow mb-4">
+                    中国传统节日
+                </h1>
+                <p class="text-white/90 max-w-2xl mx-auto">
+                    岁月轮回中的文化密码，凝结千年的生活智慧
+                </p>
+            </div>
+        </section>
+
+        <!-- 内容介绍 -->
+        <section class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- 左侧内容 -->
+                <div class="lg:col-span-2">
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        节日的文化内涵
+                    </h2>
+                    
+                    <div class="prose max-w-none mb-8">
+                        <p class="mb-4 leading-relaxed">
+                            中国传统节日是中华文明的重要组成部分，起源于农耕文明，与自然节气、神话传说、民俗风情紧密相连。从春节辞旧迎新到中秋赏月思亲，每个节日都承载着民族的情感记忆和文化认同。
+                        </p>
+                        
+                        <p class="mb-6 leading-relaxed">
+                            传统节日不仅是家人团聚的时刻，更是文化传承的重要载体。通过节日习俗的延续，我们得以连接过去与现在，理解中国人"天人合一"的时间观念和"慎终追远"的伦理思想。
+                        </p>
+                        
+                        <div class="my-8">
+                            <img src="https://img95.699pic.com/photo/50764/2565.jpg_wh860.jpg" alt="春节团圆饭" class="w-full h-auto rounded-lg shadow-md">
+                            <p class="text-sm text-gray-500 mt-2 text-center">春节团圆饭体现了中国人重视家庭的文化传统</p>
+                        </div>
+                    </div>
+                    
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        主要传统节日
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="festival-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-fireworks"></i></span>
+                                <h3 class="font-serif font-bold text-xl">春节</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                农历新年，是中国最重要的传统节日，象征着新的开始，习俗包括贴春联、吃年夜饭、拜年等。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="festival-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-moon-o"></i></span>
+                                <h3 class="font-serif font-bold text-xl">中秋节</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                农历八月十五，以赏月、吃月饼、家人团聚为主要习俗，寄托着人们对团圆的向往。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="festival-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-leaf"></i></span>
+                                <h3 class="font-serif font-bold text-xl">清明节</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                兼具自然节气与人文纪念的节日，主要习俗为扫墓祭祖、踏青郊游，体现了中国人慎终追远的观念。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="festival-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-tint"></i></span>
+                                <h3 class="font-serif font-bold text-xl">端午节</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                农历五月初五，起源于对屈原的纪念，习俗包括吃粽子、赛龙舟、挂艾草等，具有驱邪纳吉的寓意。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 右侧边栏 -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white p-6 rounded-lg shadow-sm sticky top-24">
+                        <h3 class="font-serif font-bold text-xl mb-4 pb-2 border-b border-gray-200">节日小知识</h3>
+                        
+                        <div class="space-y-4 mb-6">
+                            <div>
+                                <h4 class="font-medium text-primary mb-2">春节贴春联</h4>
+                                <p class="text-gray-600 text-sm">
+                                    春联起源于桃符，最初用于驱邪避灾，后演变为表达美好愿望的装饰，对仗工整，平仄协调。
+                                </p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-medium text-primary mb-2">中秋赏月</h4>
+                                <p class="text-gray-600 text-sm">
+                                    中秋节赏月习俗始于唐代，宋代以后逐渐盛行，明月象征着团圆和思念，成为诗词中的常见意象。
+                                </p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-medium text-primary mb-2">端午五彩绳</h4>
+                                <p class="text-gray-600 text-sm">
+                                    端午节系五彩绳的习俗寓意驱邪避灾，五彩代表五行，象征着对健康平安的祝愿。
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <a href="网站开发-传统文化.html#gallery" class="block w-full bg-primary hover:bg-primary/90 text-white text-center font-medium py-3 rounded-md transition-colors">
+                            查看节日图鉴
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 现代传承 -->
+        <section class="bg-primary/5 py-12">
+            <div class="container mx-auto px-4">
+                <h2 class="font-serif font-bold text-2xl md:text-3xl mb-8 text-center">传统节日的现代传承</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-(repeat(auto-fit,minmax(300px,1fr))) gap-6">
+                    <div class="bg-white p-6 rounded-lg shadow-sm text-center">
+                        <div class="text-primary text-3xl mb-4"><i class="fa fa-flag"></i></div>
+                        <h4 class="font-bold text-xl mb-3 text-center">法定节假日</h3>
+                        <p class="text-gray-600 text-sm">
+                            春节、清明节、端午节、中秋节被列为法定节假日，保障了人们参与节日活动的时间，促进了传统节日的传承。
+                        </p>
+                     </div>
+                     
+                
+                     
+                     
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <div class="text-primary text-3xl mb-4

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>传统哲学 - 中国传统文化</title>
+    <!-- 引入外部资源 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- 配置Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4A3728', // 古籍棕
+                        secondary: '#8B5A2B', // 朱砂红
+                        ink: '#2D2926', // 墨色
+                        paper: '#F8F4E3', // 宣纸色
+                        philosophy: '#5D6970', // 青竹灰
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif', 'STSong'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- 自定义工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+            }
+            .bg-texture {
+                background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23d1c2a6' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+            }
+            .philosophy-card {
+                transition: all 0.3s ease;
+            }
+            .philosophy-card:hover {
+                transform: translateY(-5px) scale(1.02);
+            }
+            .quote-block {
+                position: relative;
+                padding: 1.5rem;
+                margin: 1.5rem 0;
+                border-left: 4px solid #8B5A2B;
+                background-color: rgba(210, 90, 43, 0.05);
+            }
+            .quote-block::before {
+                content: '"';
+                position: absolute;
+                top: -0.5rem;
+                left: 0.5rem;
+                font-size: 3rem;
+                line-height: 1;
+                color: #8B5A2B;
+                opacity: 0.3;
+            }
+        }
+    </style>
+    
+    <!-- 引入字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-paper bg-texture text-ink font-sans">
+    <!-- 导航栏 -->
+    <header class="bg-paper/90 backdrop-blur-sm shadow-sm py-3">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="网站开发-传统文化.html" class="flex items-center space-x-2">
+                <span class="text-primary text-2xl"><i class="fa fa-book"></i></span>
+                <span class="font-serif font-bold text-xl">文传</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-6">
+                <a href="网站开发-传统文化.html#home" class="hover:text-primary transition-colors">首页</a>
+                <a href="网站开发-传统文化.html#culture" class="hover:text-primary transition-colors">传统文化</a>
+                <a href="#" class="text-primary font-medium">传统哲学</a>
+                <a href="网站开发-传统文化.html#stories" class="hover:text-primary transition-colors">传承故事</a>
+                <a href="网站开发-传统文化.html#gallery" class="hover:text-primary transition-colors">文化图鉴</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="pt-8 pb-16">
+        <!-- 标题区域 -->
+        <section class="relative h-64 md:h-80 flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="C:\Users\17352\Downloads\传统文化的传承故事 (1).png" alt="传统哲学背景" class="w-full h-full object-cover opacity-60">
+                <div class="absolute inset-0 bg-primary/20"></div>
+            </div>
+            <div class="container mx-auto px-4 z-10 text-center">
+                <h1 class="font-serif font-bold text-[clamp(2rem,5vw,3rem)] text-white text-shadow mb-4">
+                    中国传统哲学
+                </h1>
+                <p class="text-white/90 max-w-2xl mx-auto">
+                    究天人之际，通古今之变
+                </p>
+            </div>
+        </section>
+
+        <!-- 内容介绍 -->
+        <section class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- 左侧内容 -->
+                <div class="lg:col-span-2">
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        传统哲学的文化内涵
+                    </h2>
+                    
+                    <div class="prose max-w-none mb-8">
+                        <p class="mb-4 leading-relaxed">
+                            中国传统哲学是中华文明的思想根基，始于先秦诸子百家，历经两千余年发展，形成了以儒家、道家为核心，法家、墨家、兵家等多元并存的思想体系。它以"究天人之际，通古今之变"为追求，探讨宇宙本源、人生意义与社会秩序。
+                        </p>
+                        
+                        <p class="mb-6 leading-relaxed">
+                            传统哲学强调"天人合一"的整体思维，注重"知行合一"的实践智慧，追求"中庸之道"的处世原则。从《周易》的阴阳变易到宋明理学的理气之辨，历代哲人以独特的智慧回答了"世界是什么""如何做人""怎样治国"等根本问题。
+                        </p>
+                        
+                        <div class="my-8 bg-secondary/30 p-4 rounded-lg">
+                            <p class="font-serif italic text-lg text-literature">
+                                <span class="text-primary font-bold">《周易》曰：</span> "一阴一阳之谓道，继之者善也，成之者性也。"
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        主要哲学流派
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="philosophy-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-user"></i></span>
+                                <h3 class="font-serif font-bold text-xl">儒家思想</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                以孔子、孟子、荀子为代表，主张"仁""礼""中庸"，注重伦理道德与社会秩序，成为两千余年中国传统文化的主流。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="philosophy-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-leaf"></i></span>
+                                <h3 class="font-serif font-bold text-xl">道家思想</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                以老子、庄子为代表，主张"道法自然""无为而治"，追求人与自然的和谐，对中国文化的审美与思维方式影响深远。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="philosophy-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-gavel"></i></span>
+                                <h3 class="font-serif font-bold text-xl">法家思想</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                以商鞅、韩非为代表，强调"法""术""势"结合，主张以法治国，对中国古代政治制度的形成具有重要影响。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="philosophy-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-university"></i></span>
+                                <h3 class="font-serif font-bold text-xl">宋明理学</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                融合儒释道思想，以程朱理学、陆王心学为代表，探讨"理""气""心"等哲学范畴，是儒家思想的哲学化发展。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        核心哲学概念
+                    </h2>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-sm mb-8">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="p-3 bg-gray-50 rounded">
+                                <h4 class="font-bold text-primary mb-2 text-lg">阴阳</h4>
+                                <p class="text-gray-600 text-sm">
+                                    宇宙中对立统一的两种力量，用以解释自然现象与社会规律，"阴阳合德而刚柔有体"。
+                                </p>
+                            </div>
+                            <div class="p-3 bg-gray-50 rounded">
+                                <h4 class="font-bold text-primary mb-2 text-lg">五行</h4>
+                                <p class="text-gray-600 text-sm">
+                                    金、木、水、火、土五种基本元素，通过相生相克关系解释万物的构成与变化。
+                                </p>
+                            </div>
+                            <div class="p-3 bg-gray-50 rounded">
+                                <h4 class="font-bold text-primary mb-2 text-lg">道</h4>
+                                <p class="text-gray-600 text-sm">
+                                    道家哲学的核心概念，指宇宙本源与自然规律，"道生一，一生二，二生三，三生万物"。
+                                </p>
+                            </div>
+                            <div class="p-3 bg-gray-50 rounded">
+                                <h4 class="font-bold text-primary mb-2 text-lg">仁</h4>
+                                <p class="text-gray-600 text-sm">
+                                    儒家思想的核心价值，指爱人、忠恕的道德情怀，"己所不欲，勿施于人"。
+                                </p>
+                            </div>
+                            <div class="p-3 bg-gray-50 rounded">
+                                <h4 class="

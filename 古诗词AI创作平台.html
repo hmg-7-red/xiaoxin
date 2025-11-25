@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>古诗词AI创作平台 | 科技与古典文学的融合</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- 配置Tailwind自定义主题 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#9E2A2B', // 中国红作为主色调
+                        secondary: '#E9B872', // 传统金色作为辅助色
+                        ink: '#2D2926', // 墨色作为文本主色
+                        paper: '#F8F4E3', // 宣纸色作为背景色
+                        bamboo: '#70877F', // 竹青色作为点缀色
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- 自定义工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            }
+            .bg-texture {
+                background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23bfa58e' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            }
+            .scroll-smooth {
+                scroll-behavior: smooth;
+            }
+        }
+    </style>
+    <!-- 引入Google字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-paper bg-texture text-ink font-sans antialiased scroll-smooth">
+    <!-- 导航栏 -->
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-paper/90 backdrop-blur-sm shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-primary text-2xl"><i class="fa fa-pagelines"></i></span>
+                <span class="font-serif font-bold text-xl md:text-2xl">文传</span>
+            </div>
+
+            <!-- 桌面导航 -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <span class="font-medium text-primary cursor-default">首页</span>
+                <span class="font-medium text-primary cursor-default">传统文化</span>
+                <span class="font-medium text-primary cursor-default">现代传承</span>
+                <span class="font-medium text-primary cursor-default">传承故事</span>
+                <span class="font-medium text-primary cursor-default">文化图鉴</span>
+                <span class="font-medium text-primary cursor-default">联系我们</span>
+            </nav>
+
+            <!-- 移动端菜单按钮 -->
+            <button id="menu-toggle" class="md:hidden text-ink text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- 移动端导航菜单 -->
+        <div id="mobile-menu" class="md:hidden hidden bg-paper border-t border-gray-200">
+            <div class="container mx-auto px-4 py-3 flex flex-col space-y-4">
+                <span class="py-2 font-medium text-primary cursor-default">首页</span>
+                <span class="py-2 font-medium text-primary cursor-default">传统文化</span>
+                <span class="py-2 font-medium text-primary cursor-default">现代传承</span>
+                <span class="py-2 font-medium text-primary cursor-default">传承故事</span>
+                <span class="py-2 font-medium text-primary cursor-default">文化图鉴</span>
+                <span class="py-2 font-medium text-primary cursor-default">联系我们</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面标题区域 -->
+    <section class="pt-28 pb-16 bg-ink text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="font-serif font-bold text-[clamp(2rem,5vw,3rem)] mb-6">古诗词AI创作平台</h1>
+                <p class="text-white/80 text-lg">用人工智能技术学习古典诗词精髓，辅助现代人创作符合格律的传统诗词，架起古今文学沟通的桥梁。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 平台详情 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <div class="space-y-8">
+                    <div>
+                        <span class="bg-primary/10 text-primary text-xs font-medium px-3 py-1 rounded-full">文化科技</span>
+                        <p class="text-sm text-gray-500 mt-2"><i class="fa fa-calendar-o mr-1"></i> 开发始于2020年，2022年正式上线</p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">缘起：一次诗词教学中的困境</h2>
+                        <p class="text-gray-700 mb-4">
+                            2019年，人工智能研究员周明在给女儿辅导唐诗时发现，孩子对古诗词很感兴趣，但格律规则（平仄、押韵、对仗）让她望而却步。这一经历让周明思考：能否用AI技术帮助现代人跨越格律障碍，更轻松地创作古典诗词？
+                        </p>
+                        <p class="text-gray-700">
+                            当时，市场上的诗词工具多停留在查询和赏析层面，缺乏真正能辅助创作的智能系统。周明联系了几位古典文学专业的同学，共同发起"诗AI"项目，计划构建一个既能学习传统诗词规律，又能辅助用户创作的智能平台。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">研发过程：让机器理解诗词之美</h2>
+                        <p class="text-gray-700 mb-4">
+                            项目最核心的挑战是如何让AI不仅掌握格律规则，更能理解诗词的意境和情感。2020年初，团队与北京大学古典文学研究所合作，构建了包含3万首唐诗宋词的标注语料库，每首诗词都标注了平仄、押韵、意象、情感等信息。
+                        </p>
+                        <p class="text-gray-700 mb-4">
+                            算法工程师王磊回忆："我们花了8个月时间解决'意境理解'的难题。最初AI生成的诗句虽然符合格律，却像白开水一样没有味道。后来我们引入了意象关联模型，让AI学习'明月'常与'思乡'关联，'柳'常与'离别'关联，生成的诗句才有了些韵味。"
+                        </p>
+                        <p class="text-gray-700">
+                            2021年教师节，平台进行了小规模测试。当一位语文老师输入"教师节，雨，感恩"三个关键词后，AI生成了"雨润青阶教师节，师恩似海记心间。春风化雨滋桃李，三尺讲台岁月艰"这样的绝句，虽然不算佳作，但准确传达了主题，让测试团队看到了希望。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">平台上线：科技赋能诗词创作</h2>
+                        <p class="text-gray-700 mb-4">
+                            2022年4月，经过27次迭代的"诗AI"平台正式上线。平台包含三大核心功能：一是"智能创作"，用户输入主题、情感或关键词，AI生成符合格律的诗词初稿；二是"格律校验"，检查用户原创诗词的平仄押韵是否合规；三是"意境拓展"，根据用户诗句推荐相关意象和表达。
+                        </p>
+                        <p class="text-gray-700 mb-4">
+                            上海某中学的语文教师刘芳成为平台的常客："我让学生用平台创作中秋主题的五言律诗，以前需要花两节课讲解格律，现在学生可以通过AI实时校验，把更多精力放在意境营造上。有个学生创作的'清辉洒九州，万户共中秋'，连我都觉得很精彩。"
+                        </p>
+                        <p class="text-gray-700">
+                            上线一年后，平台注册用户突破50万，生成诗词超过300万首。数据分析显示，80%的用户是30岁以下的年轻人，其中65%表示通过平台增强了对古典诗词的兴趣，42%开始系统学习传统诗词知识。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">文化影响：让诗词回归生活</h2>
+                        <p class="text-gray-700 mb-4">
+                            2023年春节，平台发起"AI助我写春联"活动，吸引了12万人参与。北京市民张先生用平台创作的春联"虎去雄风在，兔来喜气浓"被邻居们争相借用，这让他很有成就感："我以前从没想过自己能写春联，现在每年都盼着用平台创作一副属于自己的春联。"
+                        </p>
+                        <p class="text-gray-700">
+                            更深远的影响在于教育领域。目前全国已有120多所中小学将平台用于诗词教学，相关教学案例显示，使用平台的学生在诗词理解和创作能力上的提升速度是传统教学的1.8倍。这种"科技+文化"的模式，为传统文化的当代传承开辟了新路径。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-ink text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center text-white/50 text-sm">
+                <p>© 2023 中国传统文化与现代传承. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all z-50">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuToggle.querySelector('i');
+            if (icon.classList.contains('fa-bars')) {
+                icon.classList.replace('fa-bars', 'fa-times');
+            } else {
+                icon.classList.replace('fa-times', 'fa-bars');
+            }
+        });
+
+        // 导航栏滚动效果
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('py-2', 'shadow');
+                navbar.classList.remove('py-3');
+
+                backToTop.classList.remove('opacity-0', 'invisible');
+                backToTop.classList.add('opacity-100', 'visible');
+            } else {
+                navbar.classList.add('py-3');
+                navbar.classList.remove('py-2', 'shadow');
+
+                backToTop.classList.add('opacity-0', 'invisible');
+                backToTop.classList.remove('opacity-100', 'visible');
+            }
+        });
+
+        // 返回顶部功能
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
+    

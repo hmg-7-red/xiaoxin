@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>传统医学 - 中国传统文化</title>
+    <!-- 引入外部资源 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- 配置Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#8B4513', // 中药赭石色
+                        secondary: '#D2B48C', // 药草黄色
+                        ink: '#333333', // 墨色
+                        paper: '#F5F5DC', // 米黄色
+                        medical: '#4A6741', // 草药绿色
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif', 'STSong'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- 自定义工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+            }
+            .bg-texture {
+                background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23d1c2a6' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+            }
+            .medical-card {
+                transition: all 0.3s ease;
+            }
+            .medical-card:hover {
+                transform: translateY(-5px) scale(1.02);
+            }
+            .herb-list {
+                columns: 2;
+                -webkit-columns: 2;
+                -moz-columns: 2;
+                gap: 1rem;
+            }
+            .process-step {
+                position: relative;
+                padding-left: 2.5rem;
+                margin-bottom: 1.5rem;
+            }
+            .process-step::before {
+                content: counter(step);
+                counter-increment: step;
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 2rem;
+                height: 2rem;
+                background-color: #8B4513;
+                color: white;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: bold;
+            }
+        }
+    </style>
+    
+    <!-- 引入字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-paper bg-texture text-ink font-sans">
+    <!-- 导航栏 -->
+    <header class="bg-paper/90 backdrop-blur-sm shadow-sm py-3">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="网站开发-传统文化.html" class="flex items-center space-x-2">
+                <span class="text-primary text-2xl"><i class="fa fa-flask"></i></span>
+                <span class="font-serif font-bold text-xl">文传</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-6">
+                <a href="网站开发-传统文化.html#home" class="hover:text-primary transition-colors">首页</a>
+                <a href="网站开发-传统文化.html#culture" class="hover:text-primary transition-colors">传统文化</a>
+                <a href="#" class="text-primary font-medium">传统医学</a>
+                <a href="网站开发-传统文化.html#stories" class="hover:text-primary transition-colors">传承故事</a>
+                <a href="网站开发-传统文化.html#gallery" class="hover:text-primary transition-colors">文化图鉴</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="pt-8 pb-16">
+        <!-- 标题区域 -->
+        <section class="relative h-64 md:h-80 flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="C:\Users\17352\Downloads\传统文化的传承故事 (3).png" alt="传统医学背景" class="w-full h-full object-cover opacity-60">
+                <div class="absolute inset-0 bg-primary/20"></div>
+            </div>
+            <div class="container mx-auto px-4 z-10 text-center">
+                <h1 class="font-serif font-bold text-[clamp(2rem,5vw,3rem)] text-white text-shadow mb-4">
+                    中国传统医学
+                </h1>
+                <p class="text-white/90 max-w-2xl mx-auto">
+                    千年岐黄术，济世活人心
+                </p>
+            </div>
+        </section>
+
+        <!-- 内容介绍 -->
+        <section class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- 左侧内容 -->
+                <div class="lg:col-span-2">
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        传统医学的文化内涵
+                    </h2>
+                    
+                    <div class="prose max-w-none mb-8">
+                        <p class="mb-4 leading-relaxed">
+                            中国传统医学，简称"中医"，是中华文明在生命科学领域的智慧结晶，距今已有数千年历史。它以阴阳五行学说为理论基础，以整体观念和辨证论治为特色，形成了独特的医学体系。
+                        </p>
+                        
+                        <p class="mb-6 leading-relaxed">
+                            传统医学强调"治未病"的预防思想，注重人与自然的和谐统一，认为人体是一个有机整体，疾病是阴阳失衡的表现。从《黄帝内经》到《本草纲目》，历代医学典籍承载着中国人对生命、健康与疾病的深刻认知。
+                        </p>
+                        
+                        <div class="my-8 bg-secondary/30 p-4 rounded-lg">
+                            <p class="font-serif italic text-lg text-literature">
+                                <span class="text-primary font-bold">《黄帝内经》曰：</span> "阴阳者，天地之道也，万物之纲纪，变化之父母，生杀之本始，神明之府也，治病必求于本。"
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        传统医学体系
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="medical-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-stethoscope"></i></span>
+                                <h3 class="font-serif font-bold text-xl">理论体系</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                以阴阳五行、脏腑经络、气血津液等理论为核心，解释人体生理病理现象，指导疾病诊断与治疗。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="medical-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-leaf"></i></span>
+                                <h3 class="font-serif font-bold text-xl">中药本草</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                利用天然药物防治疾病，《本草纲目》记载药物1892种，中药配伍讲究"君臣佐使"，注重药物之间的协同作用。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="medical-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-pin"></i></span>
+                                <h3 class="font-serif font-bold text-xl">针灸推拿</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                通过刺激穴位调节人体气血运行，针灸、艾灸、推拿、拔罐等疗法具有疏通经络、调和气血的作用。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="medical-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-heartbeat"></i></span>
+                                <h3 class="font-serif font-bold text-xl">养生之道</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                注重顺应自然、起居有常、饮食有节，太极拳、八段锦等养生方法体现了"动静结合"的养生理念。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        中药炮制流程
+                    </h2>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-sm mb-8">
+                        <ol class="process-step list-none">
+                            <li class="process-step">采收：根据药物特性，按时令采收植物的根、茎、叶、花、果实等部位</li>
+                            <li class="process-step">净制：去除杂质、泥沙及非药用部位，保证药材纯净</li>
+                            <li class="process-step">切制：将药材切成片、段、块等不同规格，便于煎煮和制剂</li>
+                            <li class="process-step">炮制：通过炒、炙、煅、蒸、煮等方法，改变药性，增强疗效或降低毒性</li>
+                            <li class="process-step">贮藏：将炮制好的药材置于干燥通风处，防止霉变、虫蛀</li>
+                        </ol>
+                    </div>
+                </div>
+                
+                <!-- 右侧边栏 -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white p-6 rounded-lg shadow-sm sticky top-24">
+                        <h3 class="font-serif font-bold text-xl mb-4 pb-2 border-b border-gray-200">医学小知识</h3>
+                        
+                        <div class="space-y-4 mb-6">
+                            <div>
+                                <h4 class="font-medium text-primary mb-2">四诊法</h4>
+                                <p class="text-gray-600 text-sm">
+                                    中医诊断疾病的四种基本方法：望（观察气色）、闻（听声音嗅气味）、问（询问症状）、切（切脉诊病）。
+                                </p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-medium text-primary mb-2">经络系统</h4>
+                                <p class="text-gray-600 text-sm">
+                                    由经脉和

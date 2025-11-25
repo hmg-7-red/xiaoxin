@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新中式园林酒店 | 传统园林意境与现代旅居体验的融合</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- 配置Tailwind自定义主题 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#9E2A2B', // 中国红作为主色调
+                        secondary: '#E9B872', // 传统金色作为辅助色
+                        ink: '#2D2926', // 墨色作为文本主色
+                        paper: '#F8F4E3', // 宣纸色作为背景色
+                        bamboo: '#70877F', // 竹青色作为点缀色
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- 自定义工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            }
+            .bg-texture {
+                background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23bfa58e' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            }
+            .scroll-smooth {
+                scroll-behavior: smooth;
+            }
+        }
+    </style>
+    <!-- 引入Google字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-paper bg-texture text-ink font-sans antialiased scroll-smooth">
+    <!-- 导航栏 -->
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-paper/90 backdrop-blur-sm shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-primary text-2xl"><i class="fa fa-pagelines"></i></span>
+                <span class="font-serif font-bold text-xl md:text-2xl">文传</span>
+            </div>
+
+            <!-- 桌面导航 -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <span class="font-medium text-primary cursor-default">首页</span>
+                <span class="font-medium text-primary cursor-default">传统文化</span>
+                <span class="font-medium text-primary cursor-default">现代传承</span>
+                <span class="font-medium text-primary cursor-default">传承故事</span>
+                <span class="font-medium text-primary cursor-default">文化图鉴</span>
+                <span class="font-medium text-primary cursor-default">联系我们</span>
+            </nav>
+
+            <!-- 移动端菜单按钮 -->
+            <button id="menu-toggle" class="md:hidden text-ink text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- 移动端导航菜单 -->
+        <div id="mobile-menu" class="md:hidden hidden bg-paper border-t border-gray-200">
+            <div class="container mx-auto px-4 py-3 flex flex-col space-y-4">
+                <span class="py-2 font-medium text-primary cursor-default">首页</span>
+                <span class="py-2 font-medium text-primary cursor-default">传统文化</span>
+                <span class="py-2 font-medium text-primary cursor-default">现代传承</span>
+                <span class="py-2 font-medium text-primary cursor-default">传承故事</span>
+                <span class="py-2 font-medium text-primary cursor-default">文化图鉴</span>
+                <span class="py-2 font-medium text-primary cursor-default">联系我们</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面标题区域 -->
+    <section class="pt-28 pb-16 bg-ink text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="font-serif font-bold text-[clamp(2rem,5vw,3rem)] mb-6">新中式园林酒店</h1>
+                <p class="text-white/80 text-lg">将江南园林的造园艺术与现代酒店功能完美融合，打造沉浸式传统文化旅居体验。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目详情 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <div class="space-y-8">
+                    <div>
+                        <span class="bg-primary/10 text-primary text-xs font-medium px-3 py-1 rounded-full">建筑设计</span>
+                        <p class="text-sm text-gray-500 mt-2"><i class="fa fa-calendar-o mr-1"></i> 始建于2018年，2021年正式开业</p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">缘起：一次江南园林的深度考察</h2>
+                        <p class="text-gray-700 mb-4">
+                            2016年，建筑师李松在为一个酒店项目做前期调研时，走访了苏州拙政园、留园等十余座古典园林。在夜游网师园时，他被那种"移步换景"、"曲径通幽"的空间体验深深打动，突然萌生了一个想法："为什么不能把这种园林意境融入现代酒店设计中？"
+                        </p>
+                        <p class="text-gray-700">
+                            当时市场上的中式酒店多流于表面符号的堆砌，缺乏对传统园林精髓的理解。李松联合园林专家、室内设计师组成团队，计划在杭州西湖畔打造一座真正体现中国园林精神的现代酒店，让住客在享受现代便利的同时，体验传统园林的居住美学。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">设计过程：传统造园术的现代转译</h2>
+                        <p class="text-gray-700 mb-4">
+                            项目最核心的挑战是如何在有限的现代酒店用地中，再现传统园林的空间意境。2017年，团队邀请了苏州园林非遗传承人张师傅加入，共同研究"缩龙成寸"的造园手法。他们借鉴了网师园"壶中天地"的布局理念，将30亩用地划分为五个相互连通又相对独立的庭院空间。
+                        </p>
+                        <p class="text-gray-700 mb-4">
+                            设计中既保留了传统园林的核心元素：如用太湖石堆叠的假山、曲折蜿蜒的回廊、月洞门分隔的空间层次，又融入了现代功能需求。例如，传统园林中的"榭"被改造为茶室兼会议室，"舫"则设计成景观餐厅。团队还创新地将客房融入假山与水景之间，每间客房都能透过窗景看到不同的园林画面。
+                        </p>
+                        <p class="text-gray-700">
+                            2019年主体工程完工时，一位参与建设的老工匠感叹："我建了一辈子房子，这是第一次见到把园林建在酒店里的，走在里面就像走在画里，却又处处方便舒适。"
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">开业运营：沉浸式文化体验的创新</h2>
+                        <p class="text-gray-700 mb-4">
+                            2021年秋，酒店正式对外营业。与普通酒店不同，这里的服务处处体现着传统文化韵味：客人办理入住时会收到一份手绘的"游园指南"；清晨有专业老师带领练习太极；傍晚可在水榭参加古琴雅集；夜间则能体验传统灯笼照明下的园林夜游。
+                        </p>
+                        <p class="text-gray-700 mb-4">
+                            上海游客周女士在住客评价中写道："入住的三天里，我最爱做的事就是在回廊里散步，看光影透过花窗在地面形成不同的图案。酒店将现代设施巧妙地隐藏在传统元素中，比如假山内的电梯、廊柱里的空调出风口，既不破坏美感又保证了舒适。"
+                        </p>
+                        <p class="text-gray-700">
+                            开业首年，酒店就接待了来自30多个国家的客人，入住率始终保持在85%以上，其中60%的客人表示是被"园林体验"这一特色吸引。许多外国游客表示，这是他们第一次如此深入地感受中国传统园林文化。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">文化影响：传统居住智慧的当代价值</h2>
+                        <p class="text-gray-700 mb-4">
+                            2022年，酒店与当地文旅部门合作开展"园林生活美学"系列活动，向公众开放部分区域，教授传统插花、茶艺、园林造景等技艺。参与活动的年轻人王颖说："通过在酒店的体验，我才理解了传统园林不只是好看，更包含着古人与自然和谐共处的生活智慧。"
+                        </p>
+                        <p class="text-gray-700">
+                            该项目还带动了当地传统工艺的复兴，酒店内的家具、灯具、装饰等多由本地非遗传承人制作，已帮助12个传统工艺作坊恢复生产。这种将文化传承、旅游体验与商业运营相结合的模式，为传统建筑文化的现代转化提供了宝贵经验。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-ink text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center text-white/50 text-sm">
+                <p>© 2023 中国传统文化与现代传承. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all z-50">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuToggle.querySelector('i');
+            if (icon.classList.contains('fa-bars')) {
+                icon.classList.replace('fa-bars', 'fa-times');
+            } else {
+                icon.classList.replace('fa-times', 'fa-bars');
+            }
+        });
+
+        // 导航栏滚动效果
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('py-2', 'shadow');
+                navbar.classList.remove('py-3');
+
+                backToTop.classList.remove('opacity-0', 'invisible');
+                backToTop.classList.add('opacity-100', 'visible');
+            } else {
+                navbar.classList.add('py-3');
+                navbar.classList.remove('py-2', 'shadow');
+
+                backToTop.classList.add('opacity-0', 'invisible');
+                backToTop.classList.remove('opacity-100', 'visible');
+            }
+        });
+
+        // 返回顶部功能
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
+    

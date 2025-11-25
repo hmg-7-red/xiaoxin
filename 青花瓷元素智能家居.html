@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>青花瓷元素智能家居 | 传统美学与现代科技的融合</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- 配置Tailwind自定义主题 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#9E2A2B', // 中国红作为主色调
+                        secondary: '#E9B872', // 传统金色作为辅助色
+                        ink: '#2D2926', // 墨色作为文本主色
+                        paper: '#F8F4E3', // 宣纸色作为背景色
+                        bamboo: '#70877F', // 竹青色作为点缀色
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- 自定义工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            }
+            .bg-texture {
+                background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23bfa58e' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            }
+            .scroll-smooth {
+                scroll-behavior: smooth;
+            }
+        }
+    </style>
+    <!-- 引入Google字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-paper bg-texture text-ink font-sans antialiased scroll-smooth">
+    <!-- 导航栏 -->
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-paper/90 backdrop-blur-sm shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-primary text-2xl"><i class="fa fa-pagelines"></i></span>
+                <span class="font-serif font-bold text-xl md:text-2xl">文传</span>
+            </div>
+
+            <!-- 桌面导航 -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <span class="font-medium text-primary cursor-default">首页</span>
+                <span class="font-medium text-primary cursor-default">传统文化</span>
+                <span class="font-medium text-primary cursor-default">现代传承</span>
+                <span class="font-medium text-primary cursor-default">传承故事</span>
+                <span class="font-medium text-primary cursor-default">文化图鉴</span>
+                <span class="font-medium text-primary cursor-default">联系我们</span>
+            </nav>
+
+            <!-- 移动端菜单按钮 -->
+            <button id="menu-toggle" class="md:hidden text-ink text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- 移动端导航菜单 -->
+        <div id="mobile-menu" class="md:hidden hidden bg-paper border-t border-gray-200">
+            <div class="container mx-auto px-4 py-3 flex flex-col space-y-4">
+                <span class="py-2 font-medium text-primary cursor-default">首页</span>
+                <span class="py-2 font-medium text-primary cursor-default">传统文化</span>
+                <span class="py-2 font-medium text-primary cursor-default">现代传承</span>
+                <span class="py-2 font-medium text-primary cursor-default">传承故事</span>
+                <span class="py-2 font-medium text-primary cursor-default">文化图鉴</span>
+                <span class="py-2 font-medium text-primary cursor-default">联系我们</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面标题区域 -->
+    <section class="pt-28 pb-16 bg-ink text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="font-serif font-bold text-[clamp(2rem,5vw,3rem)] mb-6">青花瓷元素智能家居</h1>
+                <p class="text-white/80 text-lg">将千年青花瓷美学融入现代智能家居设计，让传统工艺在科技生活中焕发新生。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目详情 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <div class="space-y-8">
+                    <div>
+                        <span class="bg-primary/10 text-primary text-xs font-medium px-3 py-1 rounded-full">传统创新</span>
+                        <p class="text-sm text-gray-500 mt-2"><i class="fa fa-calendar-o mr-1"></i> 项目始于2020年，2022年推出首批产品</p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">灵感来源：一次博物馆的邂逅</h2>
+                        <p class="text-gray-700 mb-4">
+                            2019年深秋，智能家居设计师陈明在景德镇陶瓷博物馆参观时，被一件明代永乐年间的青花缠枝莲纹压手杯深深吸引。杯身简洁流畅的线条与雅致的青花图案，让他突然想到："为什么不能把这种东方美学融入冷冰冰的智能设备中？"
+                        </p>
+                        <p class="text-gray-700">
+                            当时，市场上的智能家居产品普遍采用极简的工业设计，缺乏文化特色。陈明与几位志同道合的设计师、工程师成立了研发小组，决定开发一系列融合青花瓷元素的智能家居产品，让科技产品既实用又富有文化内涵。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">研发过程：传统与科技的平衡术</h2>
+                        <p class="text-gray-700 mb-4">
+                            项目初期，团队面临的最大挑战是如何在现代工业材料上呈现青花瓷的美感。2020年3月，他们邀请景德镇非遗传承人王师傅加入团队，共同探索解决方案。经过17次试验，终于开发出一种特殊的陶瓷釉面涂层，可应用在智能设备外壳上，既保留了青花的韵味，又满足了耐用性要求。
+                        </p>
+                        <p class="text-gray-700 mb-4">
+                            设计上，团队从300多件经典青花瓷中提取了莲纹、云纹、海水纹等12种核心元素，进行现代化简化。以智能台灯为例，设计师保留了青花缠枝纹的基本结构，但将原有的繁复细节简化为更抽象的线条，既呼应传统，又不显得突兀。
+                        </p>
+                        <p class="text-gray-700">
+                            2021年5月，首批 prototypes（原型机）完成。在内部测试会上，一位90后测试员反馈："当我用语音控制带有青花图案的智能音箱播放古筝曲时，突然有种古今交融的奇妙感觉。"这句话让团队确信，他们找到了传统与现代的最佳结合点。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">产品上市：市场的热烈反响</h2>
+                        <p class="text-gray-700 mb-4">
+                            2022年4月，"青韵"系列智能家居产品正式发布，包括智能台灯、温控器、音箱和开关面板四款产品。首发当日，限量1000套的礼盒装在15分钟内售罄，远超团队预期。
+                        </p>
+                        <p class="text-gray-700 mb-4">
+                            上海的用户李女士在使用反馈中写道："我家装修是新中式风格，之前总找不到合适的智能设备，这套青花系列完美融入了我的家。朋友来访时，总会被开关上的青花图案吸引，这让我有机会分享青花瓷的美。"
+                        </p>
+                        <p class="text-gray-700">
+                            更意外的是，该系列产品吸引了不少外国消费者。据电商平台数据显示，首批产品中约15%被销往海外，许多国际买家表示，这是他们第一次通过日常用品接触到中国青花瓷文化。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">文化影响：让传统走进日常生活</h2>
+                        <p class="text-gray-700 mb-4">
+                            2023年初，团队与景德镇陶瓷馆合作开展"青花智能家居设计工作坊"，邀请普通消费者参与青花元素的再创作。参与者王先生表示："通过设计过程，我才真正理解了青花瓷纹样中蕴含的对称美和寓意，这种文化传播方式比参观博物馆更生动。"
+                        </p>
+                        <p class="text-gray-700">
+                            目前，该系列已推出第二代产品，新增了基于青花山水纹的智能窗帘和基于婴戏纹的儿童智能台灯。据统计，购买该系列产品的用户中，有63%表示因此增加了对青花瓷文化的兴趣，其中28%的用户开始主动了解更多传统陶瓷知识。这种"日用品承载文化"的模式，为传统文化的现代传播提供了新路径。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-ink text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center text-white/50 text-sm">
+                <p>© 2023 中国传统文化与现代传承. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all z-50">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuToggle.querySelector('i');
+            if (icon.classList.contains('fa-bars')) {
+                icon.classList.replace('fa-bars', 'fa-times');
+            } else {
+                icon.classList.replace('fa-times', 'fa-bars');
+            }
+        });
+
+        // 导航栏滚动效果
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('py-2', 'shadow');
+                navbar.classList.remove('py-3');
+
+                backToTop.classList.remove('opacity-0', 'invisible');
+                backToTop.classList.add('opacity-100', 'visible');
+            } else {
+                navbar.classList.add('py-3');
+                navbar.classList.remove('py-2', 'shadow');
+
+                backToTop.classList.add('opacity-0', 'invisible');
+                backToTop.classList.remove('opacity-100', 'visible');
+            }
+        });
+
+        // 返回顶部功能
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
+    

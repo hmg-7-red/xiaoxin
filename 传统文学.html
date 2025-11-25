@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>传统文学 - 中国传统文化</title>
+    <!-- 引入外部资源 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- 配置Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#8B0000', // 墨红色
+                        secondary: '#D2B48C', // 宣纸色
+                        ink: '#333333', // 墨色
+                        paper: '#F5F5DC', // 米黄色
+                        literature: '#4A3728', // 古籍棕
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif', 'STSong'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- 自定义工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+            }
+            .bg-texture {
+                background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23d1c2a6' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+            }
+            .literature-card {
+                transition: all 0.3s ease;
+            }
+            .literature-card:hover {
+                transform: translateY(-5px) scale(1.02);
+            }
+            .poem-line {
+                display: flex;
+                align-items: baseline;
+                margin: 0.5rem 0;
+                position: relative;
+                padding-left: 1.5rem;
+            }
+            .poem-line::before {
+                content: "「";
+                position: absolute;
+                left: 0;
+                color: #8B0000;
+                font-size: 1.5rem;
+                line-height: 0.8;
+            }
+            .poem-line::after {
+                content: "」";
+                position: absolute;
+                right: 0;
+                color: #8B0000;
+                font-size: 1.5rem;
+                line-height: 0.8;
+            }
+        }
+    </style>
+    
+    <!-- 引入字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-paper bg-texture text-ink font-sans">
+    <!-- 导航栏 -->
+    <header class="bg-paper/90 backdrop-blur-sm shadow-sm py-3">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="网站开发-传统文化.html" class="flex items-center space-x-2">
+                <span class="text-primary text-2xl"><i class="fa fa-book"></i></span>
+                <span class="font-serif font-bold text-xl">文传</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-6">
+                <a href="网站开发-传统文化.html#home" class="hover:text-primary transition-colors">首页</a>
+                <a href="网站开发-传统文化.html#culture" class="hover:text-primary transition-colors">传统文化</a>
+                <a href="#" class="text-primary font-medium">传统文学</a>
+                <a href="网站开发-传统文化.html#stories" class="hover:text-primary transition-colors">传承故事</a>
+                <a href="网站开发-传统文化.html#gallery" class="hover:text-primary transition-colors">文化图鉴</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="pt-8 pb-16">
+        <!-- 标题区域 -->
+        <section class="relative h-64 md:h-80 flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="C:\Users\17352\Downloads\传统文化的传承故事 (2).png" alt="传统文学背景" class="w-full h-full object-cover opacity-60">
+                <div class="absolute inset-0 bg-primary/20"></div>
+            </div>
+            <div class="container mx-auto px-4 z-10 text-center">
+                <h1 class="font-serif font-bold text-[clamp(2rem,5vw,3rem)] text-white text-shadow mb-4">
+                    中国传统文学
+                </h1>
+                <p class="text-white/90 max-w-2xl mx-auto">
+                    笔墨凝千年智慧，文字载万古风流
+                </p>
+            </div>
+        </section>
+
+        <!-- 内容介绍 -->
+        <section class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- 左侧内容 -->
+                <div class="lg:col-span-2">
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        文学的文化内涵
+                    </h2>
+                    
+                    <div class="prose max-w-none mb-8">
+                        <p class="mb-4 leading-relaxed">
+                            中国传统文学是中华文明的精神载体，从甲骨文卜辞到唐宋诗词，从诸子散文到明清小说，历经三千余年而绵延不绝。它不仅是语言艺术的巅峰，更蕴含着中国人的哲学思想、伦理观念与审美追求。
+                        </p>
+                        
+                        <p class="mb-6 leading-relaxed">
+                            传统文学强调"文以载道"，追求"言有尽而意无穷"的境界。无论是《诗经》的现实主义，还是《楚辞》的浪漫情怀，亦或是唐诗宋词的格律之美，都体现了中国人对生命、自然与社会的深刻思考。
+                        </p>
+                        
+                        <div class="my-8 bg-secondary/30 p-4 rounded-lg">
+                            <p class="font-serif italic text-lg text-literature">
+                                <span class="text-primary font-bold">孔子曰：</span> "不学诗，无以言；不学礼，无以立。"——《论语》
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        主要文学体裁
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="literature-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-pagelines"></i></span>
+                                <h3 class="font-serif font-bold text-xl">诗词歌赋</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                从《诗经》《楚辞》到唐诗宋词，中国诗词以凝练的语言、优美的韵律，表达丰富的情感与哲思，是传统文学的皇冠。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="literature-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-book"></i></span>
+                                <h3 class="font-serif font-bold text-xl">诸子散文</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                春秋战国时期诸子百家的著作，如《论语》《孟子》《庄子》等，奠定了中国哲学与思想的基础。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="literature-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-file-text-o"></i></span>
+                                <h3 class="font-serif font-bold text-xl">史传文学</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                《史记》《汉书》等史书开创了纪传体文学传统，兼具史学价值与文学魅力，被鲁迅誉为"史家之绝唱"。
+                             </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                 <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                           
+                        
+                        <div class="literature-card bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <span class="text-primary text-2xl mr-3"><i class="fa fa-story"></i></span>
+                                <h3 class="font-serif font-bold text-xl">古典小说</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                从唐传奇到明清小说，《红楼梦》《西游记》等四大名著代表了中国古典小说的最高成就，深受世界读者喜爱。
+                            </p>
+                            <a href="#" class="text-primary text-sm font-medium hover:underline inline-flex items-center">
+                                <i class="fa fa-angle-right ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <h2 class="font-serif font-bold text-2xl mb-6 text-ink border-l-4 border-primary pl-4">
+                        经典名句赏析
+                    </h2>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-sm mb-8">
+                        <div class="poem-line text-lg font-serif">
+                            关关雎鸠，在河之洲。窈窕淑女，君子好逑。
+                        </div>
+                        <div class="poem-line text-lg font-serif">
+                            路漫漫其修远兮，吾将上下而求索。
+                        </div>
+                        <div class="poem-line text-lg font-serif">
+                            大漠孤烟直，长河落日圆。
+                        </div>
+                        <div class="poem-line text-lg font-serif">
+                            人生自古谁无死？留取丹心照汗青。
+                        </div>
+                        <div class="poem-line text-lg font-serif">
+                            世事洞明皆学问，人情练达即文章。
+                        </div>
+                        <p class="text-sm text-gray-500 mt-4 text-right">—— 分别选自《诗经》《楚辞》、王维、文天祥、《红楼梦》</p>
+                    </div>
+                </div>
+                
+                <!-- 右侧边栏 -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white p-6 rounded-lg shadow-sm sticky top-24">
+                        <h3 class="font-serif font-bold text-xl mb-4 pb-2 border-b border-gray-200">文学小知识</h3>
+                        
+                        <div class="space-y-4 mb-6">
+                            <div>
+                                <h4 class="font-medium text-primary mb-2">四书五经</h4>
+                                <p class="text-gray-600 text-sm">
+                                    四书指《大学》《中庸》《论语》《孟子》，五经指《诗经》《尚书》《礼记》《易经》《春秋》，是儒家经典的核心。
+                                </p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-medium text-primary mb

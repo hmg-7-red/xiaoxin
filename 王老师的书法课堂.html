@@ -1,0 +1,344 @@
+ <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王老师的书法课堂 - 传统文化传承者</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- 配置Tailwind自定义主题 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#9E2A2B', // 中国红作为主色调
+                        secondary: '#E9B872', // 传统金色作为辅助色
+                        ink: '#2D2926', // 墨色作为文本主色
+                        paper: '#F8F4E3', // 宣纸色作为背景色
+                        bamboo: '#70877F', // 竹青色作为点缀色
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- 自定义工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            }
+            .bg-texture {
+                background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23bfa58e' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            }
+            .scroll-smooth {
+                scroll-behavior: smooth;
+            }
+            .section-divider {
+                position: relative;
+                height: 30px;
+                overflow: hidden;
+            }
+            .section-divider::after {
+                content: "❦";
+                position: absolute;
+                left: 50%;
+                transform: translateX(-50%);
+                color: #9E2A2B;
+                font-size: 1.5rem;
+            }
+            .section-divider::before {
+                content: "";
+                position: absolute;
+                width: 45%;
+                height: 1px;
+                background-color: #9E2A2B;
+                top: 50%;
+            }
+            .section-divider::before {
+                left: 0;
+            }
+            .section-divider::after {
+                background-color: #F8F4E3;
+                padding: 0 1rem;
+            }
+        }
+    </style>
+    <!-- 引入Google字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-paper bg-texture text-ink font-sans antialiased scroll-smooth">
+    <!-- 导航栏 -->
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-paper/90 backdrop-blur-sm shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <span class="text-primary text-2xl"><i class="fa fa-pagelines"></i></span>
+                <span class="font-serif font-bold text-xl md:text-2xl">文传</span>
+            </a>
+
+            <!-- 桌面导航 -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <span class="font-medium text-primary cursor-default">首页</span>
+                <span class="font-medium text-primary cursor-default">传统文化</span>
+                <span class="font-medium text-primary cursor-default">现代传承</span>
+                <span class="font-medium text-primary cursor-default">传承故事</span>
+                <span class="font-medium text-primary cursor-default">文化图鉴</span>
+                <span class="font-medium text-primary cursor-default">联系我们</span>
+            </nav>
+
+            <!-- 移动端菜单按钮 -->
+            <button id="menu-toggle" class="md:hidden text-ink text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- 移动端导航菜单 -->
+        <div id="mobile-menu" class="md:hidden hidden bg-paper border-t border-gray-200">
+            <div class="container mx-auto px-4 py-3 flex flex-col space-y-4">
+                <span class="py-2 font-medium text-primary cursor-default">首页</span>
+                <span class="py-2 font-medium text-primary cursor-default">传统文化</span>
+                <span class="py-2 font-medium text-primary cursor-default">现代传承</span>
+                <span class="py-2 font-medium text-primary cursor-default">传承故事</span>
+                <span class="py-2 font-medium text-primary cursor-default">文化图鉴</span>
+                <span class="py-2 font-medium text-primary cursor-default">联系我们</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 文章头部 -->
+    <section class="pt-24 pb-12 bg-ink text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <span class="inline-block bg-primary/90 text-white text-sm font-medium px-3 py-1 rounded-full mb-6">传统书法</span>
+                <h1 class="font-serif font-bold text-[clamp(1.8rem,5vw,3rem)] mb-6 leading-tight">王老师的书法课堂</h1>
+                <div class="flex items-center text-white/80 mb-8">
+                    <div>
+                        <div class="font-medium">文传编辑部</div>
+                        <div class="text-sm">发布于 2023年11月2日 · 阅读时间 7分钟</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 文章内容 -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <div class="prose prose-lg max-w-none text-ink">
+                    <p>清晨六点，墨香已经弥漫了整个书房。王静怡老师铺开宣纸，研好松烟墨，开始了一天的书法练习。这位六十岁的书法教育家，已经在笔墨之间耕耘了四十余年，她的书法课堂也已开办二十载，培养了上千名热爱书法的学生。</p>
+                    
+                    <h2 class="font-serif text-2xl md:text-3xl text-primary mt-10 mb-6">笔墨相伴的少年时代</h2>
+                    
+                    <p>"我的祖父是前清秀才，家里藏有许多古籍碑帖。"王老师回忆道，"记得五岁那年，祖父握着我的手，写下了第一个'人'字。那宣纸的触感、毛笔的柔软和墨汁的清香，从此在我心里扎了根。"</p>
+                    
+                    <p>在那个物质匮乏的年代，练习书法是件奢侈的事。王老师常常在地上用树枝练字，省下零花钱买最便宜的毛边纸。十五岁时，她的作品就在市里的青少年书法比赛中获奖，这更坚定了她追求书法艺术的决心。</p>
+                    
+                    <h2 class="font-serif text-2xl md:text-3xl text-primary mt-10 mb-6">书法教育的坚守者</h2>
+                    
+                    <p>大学毕业后，王老师成为了一名语文教师，但她从未放弃书法。上世纪九十年代，她毅然辞去稳定的工作，开办了自己的书法工作室。"当时很多人不理解，觉得我太冒险了。"王老师笑着说，"但我坚信，书法不只是艺术，更是一种文化传承。"</p>
+                    
+                    <p>与其他培训机构不同，王老师的课堂从不追求速成。她坚持让学生从基本笔画学起，先临摹再创作，注重培养学生的耐心和专注力。"书法如人生，急不得。一笔一划都要稳扎稳打，才能写出有风骨的字。"</p>
+                    
+                    <blockquote class="border-l-4 border-primary pl-4 italic my-8">
+                        "笔墨是载体，文化是灵魂。我教的不只是写字，更是通过书法传承中华文化的精髓。"
+                    </blockquote>
+                    
+                    <h2 class="font-serif text-2xl md:text-3xl text-primary mt-10 mb-6">书法中的育人之道</h2>
+                    
+                    <p>在王老师看来，书法教育也是人格教育。"写书法要心平气和，专注专一，这对现代人尤其重要。"她解释道，"很多孩子刚来的时候坐不住，写几个字就想跑。但经过一段时间的练习，他们变得沉稳了，有耐心了。"</p>
+                    
+                    <p>她特别注重因材施教，根据每个学生的性格特点推荐不同的书体：性格急躁的学生练习楷书，培养稳重；性格内向的学生学习行书，培养灵动；而对于缺乏自信的学生，则从隶书入手，体会书法的大气磅礴。</p>
+                    
+                    <h2 class="font-serif text-2xl md:text-3xl text-primary mt-10 mb-6">传统与现代的融合</h2>
+                    
+                    <p>随着科技的发展，王老师也在尝试将传统书法与现代技术结合。近年来，她开设了线上课程，通过视频教学让更多人受益。同时，她也鼓励学生在掌握传统技法的基础上进行创新，将书法元素融入现代设计。</p>
+                    
+                    <p>"传统不是一成不变的，"王老师说，"我们要像王羲之、颜真卿那样，在继承前人的基础上形成自己的风格。书法要走进生活，才能真正活起来。"</p>
+                    
+                    <h2 class="font-serif text-2xl md:text-3xl text-primary mt-10 mb-6">传承之路，生生不息</h2>
+                    
+                    <p>如今，王老师的学生遍布各行各业，有不少人也成为了书法老师，将这份热爱传递下去。每年春节前，她都会组织学生开展义务写春联活动，让书法艺术走进社区，贴近生活。</p>
+                    
+                    <p>"我最大的心愿，是让更多人了解书法、喜欢书法。"王老师的眼中闪烁着光芒，"书法是中华文化的根，只要还有人在写，这份文化就不会断。看着孩子们笔下流淌出的字迹，我就看到了希望。"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 订阅部分 -->
+    <section class="py-16 bg-primary text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">
+                    订阅文化传承通讯
+                </h2>
+                <p class="mb-8 opacity-90">
+                    获取更多传承者故事和传统文化资讯，与我们一起关注文化的传承与创新。
+                </p>
+                <form class="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto">
+                    <input type="email" placeholder="请输入您的邮箱地址" class="flex-grow px-5 py-3 rounded-md text-ink focus:outline-none focus:ring-2 focus:ring-secondary">
+                    <button type="button" class="bg-secondary hover:bg-secondary/90 text-ink font-medium px-6 py-3 rounded-md transition-all whitespace-nowrap">
+                        立即订阅
+                    </button>
+                </form>
+                <p class="mt-4 text-sm opacity-80">
+                    我们尊重您的隐私，不会向第三方分享您的信息。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-ink text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <span class="text-primary text-2xl"><i class="fa fa-pagelines"></i></span>
+                        <span class="font-serif font-bold text-xl text-white">文传</span>
+                    </div>
+                    <p class="text-white/70 mb-6">
+                        传承文化之根，绽放时代之光。我们致力于传统文化的保护、传承与创新。
+                    </p>
+                    <div class="flex space-x-4">
+                        <span class="text-white/70 cursor-pointer hover:text-primary transition-colors">
+                            <i class="fa fa-weixin text-xl"></i>
+                        </span>
+                        <span class="text-white/70 cursor-pointer hover:text-primary transition-colors">
+                            <i class="fa fa-weibo text-xl"></i>
+                        </span>
+                        <span class="text-white/70 cursor-pointer hover:text-primary transition-colors">
+                            <i class="fa fa-instagram text-xl"></i>
+                        </span>
+                        <span class="text-white/70 cursor-pointer hover:text-primary transition-colors">
+                            <i class="fa fa-youtube-play text-xl"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6">快速链接</h4>
+                    <ul class="space-y-3">
+                        <li><span class="text-white/70 cursor-default">首页</span></li>
+                        <li><span class="text-white/70 cursor-default">传统文化</span></li>
+                        <li><span class="text-white/70 cursor-default">现代传承</span></li>
+                        <li><span class="text-white/70 cursor-default">传承故事</span></li>
+                        <li><span class="text-white/70 cursor-default">文化图鉴</span></li>
+                        <li><span class="text-white/70 cursor-default">联系我们</span></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6">文化分类</h4>
+                    <ul class="space-y-3">
+                        <li><span class="text-white/70 cursor-default">传统艺术</span></li>
+                        <li><span class="text-white/70 cursor-default">传统节日</span></li>
+                        <li><span class="text-white/70 cursor-default">传统工艺</span></li>
+                        <li><span class="text-white/70 cursor-default">传统文学</span></li>
+                        <li><span class="text-white/70 cursor-default">传统医学</span></li>
+                        <li><span class="text-white/70 cursor-default">传统哲学</span></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6">联系方式</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fa fa-map-marker text-primary mt-1 mr-3"></i>
+                            <span class="text-white/70">北京市东城区传统文化交流中心</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-phone text-primary mt-1 mr-3"></i>
+                            <span class="text-white/70">010-12345678</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-envelope text-primary mt-1 mr-3"></i>
+                            <span class="text-white/70">contact@culture.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 text-center text-white/50 text-sm">
+                <p>© 2023 中国传统文化与现代传承. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all z-50">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuToggle.querySelector('i');
+            if (icon.classList.contains('fa-bars')) {
+                icon.classList.replace('fa-bars', 'fa-times');
+            } else {
+                icon.classList.replace('fa-times', 'fa-bars');
+            }
+        });
+
+        // 导航栏滚动效果
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('py-2', 'shadow');
+                navbar.classList.remove('py-3');
+
+                backToTop.classList.remove('opacity-0', 'invisible');
+                backToTop.classList.add('opacity-100', 'visible');
+            } else {
+                navbar.classList.add('py-3');
+                navbar.classList.remove('py-2', 'shadow');
+
+                backToTop.classList.add('opacity-0', 'invisible');
+                backToTop.classList.remove('opacity-100', 'visible');
+            }
+        });
+
+        // 返回顶部功能
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // 移除所有链接功能
+        document.querySelectorAll('a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+            });
+        });
+        
+        // 将页脚导航项设为不可点击
+        document.querySelectorAll('footer span.cursor-pointer').forEach(item => {
+            item.classList.remove('cursor-pointer');
+            item.classList.add('cursor-default');
+        });
+    </script>
+</body>
+</html>
+    

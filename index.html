@@ -1,0 +1,865 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>中国传统文化与现代传承</title>
+</head>
+
+<body><!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中国传统文化与现代传承</title>
+<!-- 引入Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- 引入Font Awesome -->
+<link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<!-- 配置Tailwind自定义主题 -->
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#9E2A2B', // 中国红作为主色调
+secondary: '#E9B872', // 传统金色作为辅助色
+ink: '#2D2926', // 墨色作为文本主色
+paper: '#F8F4E3', // 宣纸色作为背景色
+bamboo: '#70877F', // 竹青色作为点缀色
+},
+fontFamily: {
+sans: ['Noto Sans SC', 'sans-serif'],
+serif: ['Noto Serif SC', 'serif'],
+},
+}
+}
+}
+</script>
+<!-- 自定义工具类 -->
+<style type="text/tailwindcss">
+@layer utilities {
+.content-auto {
+content-visibility: auto;
+}
+.text-shadow {
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+.bg-texture {
+background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23bfa58e' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+.scroll-smooth {
+scroll-behavior: smooth;
+}
+.section-divider {
+position: relative;
+height: 30px;
+overflow: hidden;
+}
+.section-divider::after {
+content: "❦";
+position: absolute;
+left: 50%;
+transform: translateX(-50%);
+color: #9E2A2B;
+font-size: 1.5rem;
+}
+.section-divider::before {
+content: "";
+position: absolute;
+width: 45%;
+height: 1px;
+background-color: #9E2A2B;
+top: 50%;
+}
+.section-divider::before {
+left: 0;
+}
+.section-divider::after {
+background-color: #F8F4E3;
+padding: 0 1rem;
+}
+}
+</style>
+<!-- 引入Google字体 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-paper bg-texture text-ink font-sans antialiased scroll-smooth">
+<!-- 导航栏 -->
+<header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-paper/90 backdrop-blur-sm shadow-sm">
+<div class="container mx-auto px-4 py-3 flex justify-between items-center">
+<a href="#" class="flex items-center space-x-2">
+<span class="text-primary text-2xl"><i class="fa fa-pagelines"></i></span>
+<span class="font-serif font-bold text-xl md:text-2xl">文传</span>
+</a>
+
+<!-- 桌面导航 -->
+<nav class="hidden md:flex items-center space-x-8">
+<a href="#home" class="font-medium hover:text-primary transition-colors">首页</a>
+<a href="#culture" class="font-medium hover:text-primary transition-colors">传统文化</a>
+<a href="#inheritance" class="font-medium hover:text-primary transition-colors">现代传承</a>
+<a href="#stories" class="font-medium hover:text-primary transition-colors">传承故事</a>
+<a href="#gallery" class="font-medium hover:text-primary transition-colors">文化图鉴</a>
+<a href="#contact" class="font-medium hover:text-primary transition-colors">联系我们</a>
+</nav>
+
+<!-- 移动端菜单按钮 -->
+<button id="menu-toggle" class="md:hidden text-ink text-xl">
+<i class="fa fa-bars"></i>
+</button>
+</div>
+
+<!-- 移动端导航菜单 -->
+<div id="mobile-menu" class="md:hidden hidden bg-paper border-t border-gray-200">
+<div class="container mx-auto px-4 py-3 flex flex-col space-y-4">
+<a href="#home" class="py-2 font-medium hover:text-primary transition-colors">首页</a>
+<a href="#culture" class="py-2 font-medium hover:text-primary transition-colors">传统文化</a>
+<a href="#inheritance" class="py-2 font-medium hover:text-primary transition-colors">现代传承</a>
+<a href="#stories" class="py-2 font-medium hover:text-primary transition-colors">传承故事</a>
+<a href="#gallery" class="py-2 font-medium hover:text-primary transition-colors">文化图鉴</a>
+<a href="#contact" class="py-2 font-medium hover:text-primary transition-colors">联系我们</a>
+</div>
+</div>
+</header>
+
+<!-- 英雄区域 -->
+<section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img src="C:\Users\17352\Downloads\传统文化的传承故事 (4).png" alt="中国传统建筑与现代城市交融的景象" class="w-full h-full object-cover opacity-60">
+<div class="absolute inset-0 bg-gradient-to-r from-ink/60 to-ink/30"></div>
+</div>
+
+<div class="container mx-auto px-4 z-10 text-center md:text-left md:max-w-3xl">
+<h1 class="font-serif font-bold text-[clamp(2.5rem,6vw,4.5rem)] text-white leading-tight text-shadow mb-6">
+传承文化之根<br>
+<span class="text-secondary">绽放时代之光</span>
+</h1>
+<p class="text-white/90 text-[clamp(1rem,2vw,1.25rem)] mb-8 max-w-xl mx-auto md:mx-0">
+探索中国传统文化的深厚底蕴，见证其在现代社会中的创新与传承，感受千年文明的永恒魅力。
+</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+<a href="#culture" class="bg-primary hover:bg-primary/90 text-white font-medium py-3 px-8 rounded-md transition-all transform hover:scale-105 shadow-lg">
+探索文化
+</a>
+<a href="#inheritance" class="bg-transparent border-2 border-white text-white hover:bg-white/10 font-medium py-3 px-8 rounded-md transition-all">
+现代传承
+</a>
+</div>
+</div>
+
+<div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
+<a href="#culture" aria-label="向下滚动"><i class="fa fa-angle-down text-3xl"></i></a>
+</div>
+</section>
+
+<!-- 传统文化部分 -->
+<section id="culture" class="py-20 bg-paper">
+<div class="container mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="font-serif font-bold text-[clamp(1.8rem,4vw,2.5rem)] text-ink mb-4">
+博大精深的传统文化
+</h2>
+<p class="text-gray-600 max-w-2xl mx-auto">
+五千年文明孕育了丰富多彩的文化形式，它们是中华民族的精神命脉，是我们在世界文化激荡中站稳脚跟的根基。
+</p>
+<div class="section-divider mt-6"></div>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- 文化类别1：传统艺术 -->
+<div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow group">
+<div class="h-56 overflow-hidden">
+<img src="https://imgs.699pic.com/images/600/399/468.jpg!detail.v1" alt="中国传统绘画艺术展示" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+</div>
+<div class="p-6">
+<div class="flex items-center mb-3">
+<span class="text-primary text-xl mr-3"><i class="fa fa-paint-brush"></i></span>
+<h3 class="font-serif font-bold text-xl">传统艺术</h3>
+</div>
+<p class="text-gray-600 mb-4">
+国画、书法、剪纸、皮影等传统艺术形式，蕴含着中国人独特的审美情趣和哲学思想，是中华美学的重要载体。
+</p>
+<a href="传统艺术.html" class="inline-flex items-center text-primary font-medium hover:underline">
+了解更多 <i class="fa fa-arrow-right ml-2 text-sm"></i>
+</a>
+</div>
+</div>
+
+<!-- 文化类别2：传统节日 -->
+<div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow group">
+<div class="h-56 overflow-hidden">
+<img src="https://ts3.tc.mm.bing.net/th/id/OIP-C._WQI7qNO9U428d2MRCTQFwHaEw?rs=1&pid=ImgDetMain&o=7&rm=3" alt="中国传统节日庆祝场景" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+</div>
+<div class="p-6">
+<div class="flex items-center mb-3">
+<span class="text-primary text-xl mr-3"><i class="fa fa-calendar"></i></span>
+<h3 class="font-serif font-bold text-xl">传统节日</h3>
+</div>
+<p class="text-gray-600 mb-4">
+春节、端午、中秋等传统节日，承载着中华民族的历史记忆、伦理观念和生活智慧，是文化传承的重要纽带。
+</p>
+<a href="传统节日.html" class="inline-flex items-center text-primary font-medium hover:underline">
+了解更多 <i class="fa fa-arrow-right ml-2 text-sm"></i>
+</a>
+</div>
+</div>
+
+<!-- 文化类别3：传统工艺 -->
+<div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow group">
+<div class="h-56 overflow-hidden">
+<img src="C:\Users\17352\Downloads\传统文化的传承故事.png" alt="中国传统工艺制作过程" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+</div>
+<div class="p-6">
+<div class="flex items-center mb-3">
+<span class="text-primary text-xl mr-3"><i class="fa fa-cogs"></i></span>
+<h3 class="font-serif font-bold text-xl">传统工艺</h3>
+</div>
+<p class="text-gray-600 mb-4">
+瓷器、丝绸、刺绣、木雕等传统工艺，体现了中国工匠精益求精的造物精神和对美好生活的追求。
+</p>
+<a href="传统工艺.html" class="inline-flex items-center text-primary font-medium hover:underline">
+了解更多 <i class="fa fa-arrow-right ml-2 text-sm"></i>
+</a>
+</div>
+</div>
+
+<!-- 文化类别4：传统文学 -->
+<div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow group">
+<div class="h-56 overflow-hidden">
+<img src="C:\Users\17352\Downloads\传统文化的传承故事 (2).png" alt="中国传统书籍与文学作品" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+</div>
+<div class="p-6">
+<div class="flex items-center mb-3">
+<span class="text-primary text-xl mr-3"><i class="fa fa-book"></i></span>
+<h3 class="font-serif font-bold text-xl">传统文学</h3>
+</div>
+<p class="text-gray-600 mb-4">
+诗词、散文、小说等文学形式，记录了中国人的情感世界和精神追求，是中华文明的重要精神财富。
+</p>
+<a href="传统文学.html" class="inline-flex items-center text-primary font-medium hover:underline">
+了解更多 <i class="fa fa-arrow-right ml-2 text-sm"></i>
+</a>
+</div>
+</div>
+
+<!-- 文化类别5：传统医学 -->
+<div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow group">
+<div class="h-56 overflow-hidden">
+<img src="C:\Users\17352\Downloads\传统文化的传承故事 (3).png" alt="中医草药与诊疗场景" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+</div>
+<div class="p-6">
+<div class="flex items-center mb-3">
+<span class="text-primary text-xl mr-3"><i class="fa fa-leaf"></i></span>
+<h3 class="font-serif font-bold text-xl">传统医学</h3>
+</div>
+<p class="text-gray-600 mb-4">
+中医、针灸、推拿等传统医学体系，蕴含着丰富的健康智慧和人与自然和谐相处的生态理念。
+</p>
+<a href="传统医学.html" class="inline-flex items-center text-primary font-medium hover:underline">
+了解更多 <i class="fa fa-arrow-right ml-2 text-sm"></i>
+</a>
+</div>
+</div>
+
+<!-- 文化类别6：传统哲学 -->
+<div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow group">
+<div class="h-56 overflow-hidden">
+<img src="C:\Users\17352\Downloads\传统文化的传承故事 (1).png" alt="中国传统哲学思想象征" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+</div>
+<div class="p-6">
+<div class="flex items-center mb-3">
+<span class="text-primary text-xl mr-3"><i class="fa fa-lightbulb-o"></i></span>
+<h3 class="font-serif font-bold text-xl">传统哲学</h3>
+</div>
+<p class="text-gray-600 mb-4">
+儒家、道家、法家等思想流派，构成了中国传统文化的思想核心，影响着中国人的价值观和行为方式。
+</p>
+<a href="传统哲学.html" class="inline-flex items-center text-primary font-medium hover:underline">
+了解更多 <i class="fa fa-arrow-right ml-2 text-sm"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 现代传承部分 -->
+<section id="inheritance" class="py-20 bg-ink text-white">
+<div class="container mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="font-serif font-bold text-[clamp(1.8rem,4vw,2.5rem)] mb-4">
+传统文化的现代传承
+</h2>
+<p class="text-white/80 max-w-2xl mx-auto">
+在快速变化的现代社会，传统文化正以新的形式焕发生机，融入当代生活，成为创新的源泉和身份认同的基石。
+</p>
+<div class="section-divider mt-6">
+<style scoped>
+#inheritance .section-divider::before,
+#inheritance .section-divider::after {
+background-color: #9E2A2B;
+color: #9E2A2B;
+}
+#inheritance .section-divider::after {
+background-color: #2D2926;
+}
+</style>
+</div>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="order-2 lg:order-1">
+<h3 class="font-serif font-bold text-2xl mb-6 text-secondary">传统与现代的碰撞</h3>
+<p class="mb-6 text-white/90 leading-relaxed">
+当代设计师、艺术家和创作者正从传统文化中汲取灵感，将传统元素与现代设计理念相结合，创造出既有文化底蕴又符合现代审美的作品。
+</p>
+<p class="mb-8 text-white/90 leading-relaxed">
+从国潮服饰到新中式建筑，从传统工艺的创新应用到数字技术对文化遗产的保护与传播，传统文化正以崭新的面貌融入现代生活的方方面面。
+</p>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
+<div class="flex items-start">
+<span class="text-secondary text-xl mt-1 mr-4"><i class="fa fa-rocket"></i></span>
+<div>
+<h4 class="font-bold text-lg mb-2">创新设计</h4>
+<p class="text-white/80 text-sm">将传统图案与现代产品结合，赋予传统文化新的生命力</p>
+</div>
+</div>
+<div class="flex items-start">
+<span class="text-secondary text-xl mt-1 mr-4"><i class="fa fa-laptop"></i></span>
+<div>
+<h4 class="font-bold text-lg mb-2">数字传承</h4>
+<p class="text-white/80 text-sm">利用数字技术保护和传播传统文化，扩大影响力</p>
+</div>
+</div>
+<div class="flex items-start">
+<span class="text-secondary text-xl mt-1 mr-4"><i class="fa fa-graduation-cap"></i></span>
+<div>
+<h4 class="font-bold text-lg mb-2">教育推广</h4>
+<p class="text-white/80 text-sm">将传统文化融入现代教育体系，培养新一代传承者</p>
+</div>
+</div>
+<div class="flex items-start">
+<span class="text-secondary text-xl mt-1 mr-4"><i class="fa fa-globe"></i></span>
+<div>
+<h4 class="font-bold text-lg mb-2">国际传播</h4>
+<p class="text-white/80 text-sm">通过文化交流与合作，向世界展示中华文化魅力</p>
+</div>
+</div>
+</div>
+
+<a href="探索创新案例.html" class="inline-block bg-primary hover:bg-primary/90 text-white font-medium py-3 px-8 rounded-md transition-all transform hover:scale-105">
+探索创新案例
+</a>
+</div>
+
+<div class="order-1 lg:order-2 relative">
+<div class="aspect-w-4 aspect-h-3 overflow-hidden rounded-lg shadow-2xl">
+<img src="https://picsum.photos/id/306/800/600" alt="现代设计中的中国传统元素" class="w-full h-full object-cover">
+</div>
+<div class="absolute -bottom-6 -left-6 w-32 h-32 bg-secondary/20 rounded-lg flex items-center justify-center backdrop-blur-sm hidden md:flex">
+<div class="text-center">
+<div class="text-3xl font-bold text-secondary">500+</div>
+<div class="text-sm text-white/90">非遗项目</div>
+</div>
+</div>
+<div class="absolute -top-6 -right-6 w-32 h-32 bg-primary/20 rounded-lg flex items-center justify-center backdrop-blur-sm hidden md:flex">
+<div class="text-center">
+<div class="text-3xl font-bold text-primary">10k+</div>
+<div class="text-sm text-white/90">传承者</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 传承故事部分 -->
+<section id="stories" class="py-20 bg-paper">
+<div class="container mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="font-serif font-bold text-[clamp(1.8rem,4vw,2.5rem)] text-ink mb-4">
+传承者的故事
+</h2>
+<p class="text-gray-600 max-w-2xl mx-auto">
+每一项传统文化的传承背后，都有一群默默坚守的人。他们用热情与执着，让古老的智慧在当代焕发新的生机。
+</p>
+<div class="section-divider mt-6"></div>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- 故事1 -->
+<div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all transform hover:-translate-y-1">
+<div class="relative">
+<img src="https://ts2.tc.mm.bing.net/th/id/OIP-C.83JOVSIL-k2WX_bYhGch2wHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="李师傅在制作传统陶瓷" class="w-full h-64 object-cover">
+<div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-ink/70 to-transparent p-4">
+<span class="text-white text-sm font-medium bg-primary/80 px-3 py-1 rounded-full">传统陶瓷</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-serif font-bold text-xl mb-2">李师傅的陶艺人生</h3>
+<p class="text-gray-600 mb-4 line-clamp-3">
+作为家族陶艺的第五代传人，李师傅坚守传统技艺六十余载，同时不断创新，将现代审美融入传统陶瓷设计，让古老的陶艺焕发新生。
+</p>
+<a href="李师傅的陶艺人生.html" class="inline-flex items-center text-primary font-medium hover:underline">
+阅读全文 <i class="fa fa-long-arrow-right ml-2"></i>
+</a>
+</div>
+</div>
+
+<!-- 故事2 -->
+<div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all transform hover:-translate-y-1">
+<div class="relative">
+<img src="https://ts1.tc.mm.bing.net/th/id/OIP-C.A1rf0lOh3NlCpcQ96Ij4TQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="王老师在教授书法" class="w-full h-64 object-cover">
+<div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-ink/70 to-transparent p-4">
+<span class="text-white text-sm font-medium bg-primary/80 px-3 py-1 rounded-full">书法教育</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-serif font-bold text-xl mb-2">王老师的书法课堂</h3>
+<p class="text-gray-600 mb-4 line-clamp-3">
+退休教师王老师在社区开设免费书法班已有十年，教授上千名学员。她创新教学方法，让年轻人爱上这门古老的艺术，传承汉字之美。
+</p>
+<a href="王老师的书法课堂.html" class="inline-flex items-center text-primary font-medium hover:underline">
+阅读全文 <i class="fa fa-long-arrow-right ml-2"></i>
+</a>
+</div>
+</div>
+
+<!-- 故事3 -->
+<div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all transform hover:-translate-y-1">
+<div class="relative">
+<img src="https://ts1.tc.mm.bing.net/th/id/R-C.a75773c78e59d295745e698479099087?rik=vBzQTJSvo85JyQ&riu=http%3a%2f%2fn.sinaimg.cn%2fsinakd10019%2f794%2fw2044h1150%2f20231123%2f77d8-6c2a117911d94868d4a63ea307528a74.jpg&ehk=SCCVXg5N5kkqFwL9mLsJEm6JwsBKa3Dyn%2bln%2fM%2bzVJs%3d&risl=&pid=ImgRaw&r=0" alt="年轻设计师展示新中式服装" class="w-full h-64 object-cover">
+<div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-ink/70 to-transparent p-4">
+<span class="text-white text-sm font-medium bg-primary/80 px-3 py-1 rounded-full">匠心独运</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-serif font-bold text-xl mb-2">漆扇传承者：匠心独运，绘就千年风华</h3>
+<p class="text-gray-600 mb-4 line-clamp-3">
+在中国浩瀚的非物质文化遗产中，漆扇以其独特的艺术魅力和精湛的制作工艺，成为了传统文化中的一颗璀璨明珠。在这背后，是一群默默无闻却心怀热忱的漆扇传承者，他们用双手和智慧，续写着这门古老技艺的辉煌篇章。
+</p>
+<a href="漆扇传承者.html" class="inline-flex items-center text-primary font-medium hover:underline">
+阅读全文 <i class="fa fa-long-arrow-right ml-2"></i>
+</a>
+</div>
+</div>
+</div>
+
+<div class="text-center mt-12">
+<a href="#" class="inline-block border-2 border-primary text-primary hover:bg-primary hover:text-white font-medium py-3 px-8 rounded-md transition-all">
+查看更多故事
+</a>
+</div>
+</div>
+</section>
+
+<!-- 文化图鉴部分 -->
+<section id="gallery" class="py-20 bg-gray-100">
+<div class="container mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="font-serif font-bold text-[clamp(1.8rem,4vw,2.5rem)] text-ink mb-4">
+文化图鉴
+</h2>
+<p class="text-gray-600 max-w-2xl mx-auto">
+透过镜头，感受传统文化的魅力与现代传承的活力，每一张图片都讲述着一个关于文化与传承的故事。
+</p>
+<div class="section-divider mt-6"></div>
+</div>
+
+<!-- 图片过滤器 -->
+<div class="flex flex-wrap justify-center gap-4 mb-10">
+<button class="gallery-filter active bg-primary text-white px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="all">
+全部
+</button>
+<button class="gallery-filter bg-white text-ink hover:bg-primary/10 px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="art">
+传统艺术
+</button>
+<button class="gallery-filter bg-white text-ink hover:bg-primary/10 px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="craft">
+传统工艺
+</button>
+<button class="gallery-filter bg-white text-ink hover:bg-primary/10 px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="festival">
+传统节日
+</button>
+<button class="gallery-filter bg-white text-ink hover:bg-primary/10 px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="modern">
+现代传承
+</button>
+</div>
+
+<!-- 图片网格 -->
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+<div class="gallery-item art" data-category="art">
+<div class="aspect-square overflow-hidden rounded-lg relative group cursor-pointer">
+<img src="C:\Users\17352\Downloads\传统文化的传承故事 (9).png" alt="中国传统山水画" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+<div class="absolute inset-0 bg-ink/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">传统山水画</span>
+</div>
+</div>
+</div>
+
+<div class="gallery-item craft" data-category="craft">
+<div class="aspect-square overflow-hidden rounded-lg relative group cursor-pointer">
+<img src="C:\Users\17352\Downloads\传统文化的传承故事 (10).png" alt="精美的刺绣作品" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+<div class="absolute inset-0 bg-ink/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">传统刺绣</span>
+</div>
+</div>
+</div>
+
+<div class="gallery-item festival" data-category="festival">
+<div class="aspect-square overflow-hidden rounded-lg relative group cursor-pointer">
+<img src="https://n.sinaimg.cn/sinacn10105/230/w2048h1382/20190406/2535-hvhrcxm1717113.jpg" alt="春节舞龙表演" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+<div class="absolute inset-0 bg-ink/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">春节舞龙</span>
+</div>
+</div>
+</div>
+
+<div class="gallery-item modern" data-category="modern">
+<div class="aspect-square overflow-hidden rounded-lg relative group cursor-pointer">
+<img src="https://img95.699pic.com/photo/60047/5898.jpg_wh300.jpg" alt="现代设计中的传统元素" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+<div class="absolute inset-0 bg-ink/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">现代设计</span>
+</div>
+</div>
+</div>
+
+<div class="gallery-item art" data-category="art">
+<div class="aspect-square overflow-hidden rounded-lg relative group cursor-pointer">
+<img src="https://pic.huitu.com/res/20190105/1094265_20190105135922284144_1.jpg" alt="书法作品展示" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+<div class="absolute inset-0 bg-ink/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">书法艺术</span>
+</div>
+</div>
+</div>
+
+<div class="gallery-item craft" data-category="craft">
+<div class="aspect-square overflow-hidden rounded-lg relative group cursor-pointer">
+<img src="https://imgs.699pic.com/images/600/654/650.jpg!detail.v1" alt="传统陶瓷制作" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+<div class="absolute inset-0 bg-ink/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">陶瓷工艺</span>
+</div>
+</div>
+</div>
+
+<div class="gallery-item festival" data-category="festival">
+<div class="aspect-square overflow-hidden rounded-lg relative group cursor-pointer">
+<img src="https://img95.699pic.com/photo/40179/2204.jpg_wh300.jpg!/fh/300/quality/90" alt="中秋赏月场景" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+<div class="absolute inset-0 bg-ink/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">中秋佳节</span>
+</div>
+</div>
+</div>
+
+<div class="gallery-item modern" data-category="modern">
+<div class="aspect-square overflow-hidden rounded-lg relative group cursor-pointer">
+<img src="https://pic.ibaotu.com/01/51/01/98Z888piCCNz.jpg-0.jpg!ww7002" alt="国潮服饰展示" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+<div class="absolute inset-0 bg-ink/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">国潮服饰</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 订阅部分 -->
+<section class="py-16 bg-primary text-white">
+<div class="container mx-auto px-4">
+<div class="max-w-4xl mx-auto text-center">
+<h2 class="font-serif font-bold text-2xl md:text-3xl mb-4">
+订阅文化传承通讯
+</h2>
+<p class="mb-8 opacity-90">
+获取最新的传统文化资讯、传承故事和活动信息，与我们一起关注文化的传承与创新。
+</p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto">
+<input type="email" placeholder="请输入您的邮箱地址" class="flex-grow px-5 py-3 rounded-md text-ink focus:outline-none focus:ring-2 focus:ring-secondary">
+<button type="submit" class="bg-secondary hover:bg-secondary/90 text-ink font-medium px-6 py-3 rounded-md transition-all whitespace-nowrap">
+立即订阅
+</button>
+</form>
+<p class="mt-4 text-sm opacity-80">
+我们尊重您的隐私，不会向第三方分享您的信息。
+</p>
+</div>
+</div>
+</section>
+
+<!-- 联系我们部分 -->
+<section id="contact" class="py-20 bg-paper">
+<div class="container mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="font-serif font-bold text-[clamp(1.8rem,4vw,2.5rem)] text-ink mb-4">
+联系我们
+</h2>
+<p class="text-gray-600 max-w-2xl mx-auto">
+如果您对传统文化传承有任何想法、建议或合作意向，欢迎与我们联系，一起为文化传承贡献力量。
+</p>
+<div class="section-divider mt-6"></div>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<div>
+<form class="bg-white p-8 rounded-lg shadow-md">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div>
+<label for="name" class="block text-gray-700 font-medium mb-2">姓名</label>
+<input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+</div>
+<div>
+<label for="email" class="block text-gray-700 font-medium mb-2">邮箱</label>
+<input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+</div>
+</div>
+<div class="mb-6">
+<label for="subject" class="block text-gray-700 font-medium mb-2">主题</label>
+<input type="text" id="subject" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+</div>
+<div class="mb-6">
+<label for="message" class="block text-gray-700 font-medium mb-2">留言</label>
+<textarea id="message" rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+</div>
+<button type="submit" class="bg-primary hover:bg-primary/90 text-white font-medium py-3 px-8 rounded-md transition-all transform hover:scale-105">
+发送留言
+</button>
+</form>
+</div>
+
+<div class="flex flex-col justify-center">
+<div class="mb-10">
+<h3 class="font-serif font-bold text-2xl mb-6 text-ink">关于我们</h3>
+<p class="text-gray-600 mb-6 leading-relaxed">
+我们是一群热爱中国传统文化的志愿者，致力于传统文化的保护、传承与创新。通过线上线下活动，我们希望让更多人了解和喜爱传统文化，并参与到文化传承的行动中来。
+</p>
+<p class="text-gray-600 leading-relaxed">
+无论您是传统文化爱好者、研究者，还是希望将传统文化融入现代生活的创新者，我们都欢迎您的加入，一起为文化传承贡献力量。
+</p>
+</div>
+
+<div class="space-y-4">
+<div class="flex items-start">
+<span class="text-primary text-xl mt-1 mr-4"><i class="fa fa-map-marker"></i></span>
+<div>
+<h4 class="font-bold text-lg mb-1">地址</h4>
+<p class="text-gray-600">北京市东城区传统文化交流中心</p>
+</div>
+</div>
+<div class="flex items-start">
+<span class="text-primary text-xl mt-1 mr-4"><i class="fa fa-phone"></i></span>
+<div>
+<h4 class="font-bold text-lg mb-1">电话</h4>
+<p class="text-gray-600">010-12345678</p>
+</div>
+</div>
+<div class="flex items-start">
+<span class="text-primary text-xl mt-1 mr-4"><i class="fa fa-envelope"></i></span>
+<div>
+<h4 class="font-bold text-lg mb-1">邮箱</h4>
+<p class="text-gray-600">contact@culture.com</p>
+</div>
+</div>
+</div>
+
+<div class="mt-8 flex space-x-4">
+<a href="#" class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center hover:bg-primary/80 transition-colors">
+<i class="fa fa-weixin"></i>
+</a>
+<a href="#" class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center hover:bg-primary/80 transition-colors">
+<i class="fa fa-weibo"></i>
+</a>
+<a href="#" class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center hover:bg-primary/80 transition-colors">
+<i class="fa fa-instagram"></i>
+</a>
+<a href="#" class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center hover:bg-primary/80 transition-colors">
+<i class="fa fa-youtube-play"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 页脚 -->
+<footer class="bg-ink text-white py-12">
+<div class="container mx-auto px-4">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+<div>
+<div class="flex items-center space-x-2 mb-6">
+<span class="text-primary text-2xl"><i class="fa fa-pagelines"></i></span>
+<span class="font-serif font-bold text-xl text-white">文传</span>
+</div>
+<p class="text-white/70 mb-6">
+传承文化之根，绽放时代之光。我们致力于传统文化的保护、传承与创新。
+</p>
+<div class="flex space-x-4">
+<a href="#" class="text-white/70 hover:text-primary transition-colors">
+<i class="fa fa-weixin text-xl"></i>
+</a>
+<a href="#" class="text-white/70 hover:text-primary transition-colors">
+<i class="fa fa-weibo text-xl"></i>
+</a>
+<a href="#" class="text-white/70 hover:text-primary transition-colors">
+<i class="fa fa-instagram text-xl"></i>
+</a>
+<a href="#" class="text-white/70 hover:text-primary transition-colors">
+<i class="fa fa-youtube-play text-xl"></i>
+</a>
+</div>
+</div>
+
+<div>
+<h4 class="font-bold text-lg mb-6">快速链接</h4>
+<ul class="space-y-3">
+<li><a href="#home" class="text-white/70 hover:text-primary transition-colors">首页</a></li>
+<li><a href="#culture" class="text-white/70 hover:text-primary transition-colors">传统文化</a></li>
+<li><a href="#inheritance" class="text-white/70 hover:text-primary transition-colors">现代传承</a></li>
+<li><a href="#stories" class="text-white/70 hover:text-primary transition-colors">传承故事</a></li>
+<li><a href="#gallery" class="text-white/70 hover:text-primary transition-colors">文化图鉴</a></li>
+<li><a href="#contact" class="text-white/70 hover:text-primary transition-colors">联系我们</a></li>
+</ul>
+</div>
+
+<div>
+<h4 class="font-bold text-lg mb-6">文化分类</h4>
+<ul class="space-y-3">
+<li><a href="#" class="text-white/70 hover:text-primary transition-colors">传统艺术</a></li>
+<li><a href="#" class="text-white/70 hover:text-primary transition-colors">传统节日</a></li>
+<li><a href="#" class="text-white/70 hover:text-primary transition-colors">传统工艺</a></li>
+<li><a href="#" class="text-white/70 hover:text-primary transition-colors">传统文学</a></li>
+<li><a href="#" class="text-white/70 hover:text-primary transition-colors">传统医学</a></li>
+<li><a href="#" class="text-white/70 hover:text-primary transition-colors">传统哲学</a></li>
+</ul>
+</div>
+
+<div>
+<h4 class="font-bold text-lg mb-6">联系方式</h4>
+<ul class="space-y-3">
+<li class="flex items-start">
+<i class="fa fa-map-marker text-primary mt-1 mr-3"></i>
+<span class="text-white/70">北京市东城区传统文化交流中心</span>
+</li>
+<li class="flex items-start">
+<i class="fa fa-phone text-primary mt-1 mr-3"></i>
+<span class="text-white/70">010-12345678</span>
+</li>
+<li class="flex items-start">
+<i class="fa fa-envelope text-primary mt-1 mr-3"></i>
+<span class="text-white/70">contact@culture.com</span>
+</li>
+</ul>
+</div>
+</div>
+
+<div class="border-t border-white/10 pt-8 text-center text-white/50 text-sm">
+<p>© 2023 中国传统文化与现代传承. 保留所有权利.</p>
+</div>
+</div>
+</footer>
+
+<!-- 返回顶部按钮 -->
+<button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all z-50">
+<i class="fa fa-arrow-up"></i>
+</button>
+
+<!-- JavaScript -->
+<script>
+// 移动端菜单切换
+const menuToggle = document.getElementById('menu-toggle');
+const mobileMenu = document.getElementById('mobile-menu');
+
+menuToggle.addEventListener('click', () => {
+mobileMenu.classList.toggle('hidden');
+const icon = menuToggle.querySelector('i');
+if (icon.classList.contains('fa-bars')) {
+icon.classList.replace('fa-bars', 'fa-times');
+} else {
+icon.classList.replace('fa-times', 'fa-bars');
+}
+});
+
+// 导航栏滚动效果
+const navbar = document.getElementById('navbar');
+const backToTop = document.getElementById('back-to-top');
+
+window.addEventListener('scroll', () => {
+if (window.scrollY > 100) {
+navbar.classList.add('py-2', 'shadow');
+navbar.classList.remove('py-3');
+
+backToTop.classList.remove('opacity-0', 'invisible');
+backToTop.classList.add('opacity-100', 'visible');
+} else {
+navbar.classList.add('py-3');
+navbar.classList.remove('py-2', 'shadow');
+
+backToTop.classList.add('opacity-0', 'invisible');
+backToTop.classList.remove('opacity-100', 'visible');
+}
+});
+
+// 返回顶部功能
+backToTop.addEventListener('click', () => {
+window.scrollTo({
+top: 0,
+behavior: 'smooth'
+});
+});
+
+// 图片过滤器功能
+const filterButtons = document.querySelectorAll('.gallery-filter');
+const galleryItems = document.querySelectorAll('.gallery-item');
+
+filterButtons.forEach(button => {
+button.addEventListener('click', () => {
+// 移除所有按钮的活跃状态
+filterButtons.forEach(btn => {
+btn.classList.remove('active', 'bg-primary', 'text-white');
+btn.classList.add('bg-white', 'text-ink', 'hover:bg-primary/10');
+});
+
+// 添加当前按钮的活跃状态
+button.classList.add('active', 'bg-primary', 'text-white');
+button.classList.remove('bg-white', 'text-ink', 'hover:bg-primary/10');
+
+const filter = button.getAttribute('data-filter');
+
+galleryItems.forEach(item => {
+if (filter === 'all' || item.getAttribute('data-category') === filter) {
+item.style.display = 'block';
+} else {
+item.style.display = 'none';
+}
+});
+});
+});
+
+// 平滑滚动
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function (e) {
+e.preventDefault();
+
+// 关闭移动端菜单（如果打开）
+if (!mobileMenu.classList.contains('hidden')) {
+mobileMenu.classList.add('hidden');
+const icon = menuToggle.querySelector('i');
+icon.classList.replace('fa-times', 'fa-bars');
+}
+
+const targetId = this.getAttribute('href');
+if (targetId === '#') return;
+
+const targetElement = document.querySelector(targetId);
+if (targetElement) {
+targetElement.scrollIntoView({
+behavior: 'smooth'
+});
+}
+});
+});
+</script>
+</body>
+</html>
+</body>
+</html>
